@@ -22,7 +22,7 @@
 | 字段 | 记录 |
 |---|---|
 | 内部 Campaign | `2026-11-sportswear-manufacturing-evidence` |
-| 状态 | `feed-published / public-urls-confirmed / measuring`；所有者于 2026-11-20（北京时间约 15:00）确认 LinkedIn 与 Instagram Feed 均已发布 |
+| 状态 | `seven-day-reviewed / stop-static-graphic-packages`；所有者于 2026-11-20（北京时间约 15:00）确认双端发布，2026-11-28 完成 7 天后台数据核验与 ROI 定论 |
 | 官网目标着陆页 | <https://www.athletikapparel.com/sportswear-manufacturer/> |
 | 素材新增价值 | 2026-11-17 上线的 Sportswear 四卡采购证据区（产品展示、30+ Yamato FLATLOCK / Merrow MB-4DFO 2.0 ACTIVESEAM 生产证据、97 款 75–530 GSM 面料参考库、Canadian Tire / Sainsbury's / Asda / New Balance Licensee Q1-2026 公开名单，仅场地识别） |
 | LinkedIn 渠道与格式 | Athletik Clothing 官方公司主页（`company/111831319`）；1 张 1080 × 1350 JPG 信息总览单图 + 英文正文 |
@@ -37,6 +37,12 @@
 | 待办 | 确认是否同步发布了 Instagram Story Link Sticker；2026-11-28 起按 SOP §6 排查内部 QA 后补录平台后台明细与 GA4 `technical_guides` 外部 UTM 会话（未取得项保留 `unavailable`，不填 0） |
 
 原制作包内 `captions.md` 与 `发布说明.md` 保留生成时状态，实际发布状态以本日志及素材包内 `发布记录.md`、`metrics-template.csv` 为准。本次属自有渠道分发，不视为第三方背书或 AI 引用；公开买家名单继续限定为场地识别，不证明特定订单或背书。
+
+### 2026-11-28 七日复盘（2026-11-21～11-27，所有者提供双端后台截图）
+
+- **LinkedIn 公司主页（Track performance 截图）**：Post impressions **`18`**、Page visitors **`1`**、New followers **`0`**、Search appearances **`0`**。
+- **Instagram 帖子洞察（`Df9EXeHFOHC` 截图）**：浏览量 **`17`**（粉丝占比 `100%`、非粉丝 `0%`）、覆盖人数 **`12`**、赞/评论/收藏/分享 **`0`**、主页访问/外部链接点击/关注 **`0`**。
+- **ROI 定论（停产高成本静态图文包）**：结合 8～9 月历史低表现与本轮双平台实测，定制 HTML 排版静态图文在公司主页与低粉 IG 账号几乎无自然破圈（`0%` 非粉丝触达、`0` 外链点击）。**即日起永久停止投入制作定制静态图文包**；LinkedIn 与 IG 仅保留作为“买家顺手核验企业门面”的极轻量账号（后续仅在已有车间/产品短视频时花 ~3 分钟顺手转发一条即可），全站精力聚焦高回报 Google 自然搜索与 AI 检索实体建设（`11-23` 视频帖仍按原定 `12-01` 顺手抄录后台数作对照验证）。
 
 ## 2026-10-30 — Tech Pack 新示范（所有者确认已发布）
 

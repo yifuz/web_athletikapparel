@@ -192,42 +192,49 @@ add_filter( 'rank_math/opengraph/facebook/og_description', 'myathletik_rank_math
 add_filter( 'rank_math/opengraph/twitter/twitter_description', 'myathletik_rank_math_knitted_fabrics_description', 22 );
 
 /**
- * Keep the Sportswear title and social title aligned with the code-first category record.
+ * Read a code-first metadata field for categories managed in PHP and synced to Rank Math.
+ *
+ * @param string $field    Category key (`seo_title` or `meta_description`).
+ * @param string $fallback Fallback value from Rank Math.
+ * @return string
+ */
+function myathletik_rank_math_code_category_field( $field, $fallback ) {
+	foreach ( array( 'sportswear-manufacturer', 'underwear-manufacturer' ) as $slug ) {
+		if ( ! is_page( $slug ) ) {
+			continue;
+		}
+		$category = myathletik_get_product_category_data( $slug );
+		return ! empty( $category[ $field ] ) ? $category[ $field ] : $fallback;
+	}
+
+	return $fallback;
+}
+
+/**
+ * Keep code-first category titles and social titles aligned with category records.
  *
  * @param string $title Rank Math generated title.
  * @return string
  */
-function myathletik_rank_math_sportswear_title( $title ) {
-	if ( ! is_page( 'sportswear-manufacturer' ) ) {
-		return $title;
-	}
-
-	$category = myathletik_get_product_category_data( 'sportswear-manufacturer' );
-
-	return ! empty( $category['seo_title'] ) ? $category['seo_title'] : $title;
+function myathletik_rank_math_category_title( $title ) {
+	return myathletik_rank_math_code_category_field( 'seo_title', $title );
 }
-add_filter( 'rank_math/frontend/title', 'myathletik_rank_math_sportswear_title', 22 );
-add_filter( 'rank_math/opengraph/facebook/og_title', 'myathletik_rank_math_sportswear_title', 22 );
-add_filter( 'rank_math/opengraph/twitter/twitter_title', 'myathletik_rank_math_sportswear_title', 22 );
+add_filter( 'rank_math/frontend/title', 'myathletik_rank_math_category_title', 22 );
+add_filter( 'rank_math/opengraph/facebook/og_title', 'myathletik_rank_math_category_title', 22 );
+add_filter( 'rank_math/opengraph/twitter/twitter_title', 'myathletik_rank_math_category_title', 22 );
 
 /**
- * Keep the Sportswear description and social description aligned with the code-first category record.
+ * Keep code-first category descriptions and social descriptions aligned with category records.
  *
  * @param string $description Rank Math generated description.
  * @return string
  */
-function myathletik_rank_math_sportswear_description( $description ) {
-	if ( ! is_page( 'sportswear-manufacturer' ) ) {
-		return $description;
-	}
-
-	$category = myathletik_get_product_category_data( 'sportswear-manufacturer' );
-
-	return ! empty( $category['meta_description'] ) ? $category['meta_description'] : $description;
+function myathletik_rank_math_category_description( $description ) {
+	return myathletik_rank_math_code_category_field( 'meta_description', $description );
 }
-add_filter( 'rank_math/frontend/description', 'myathletik_rank_math_sportswear_description', 22 );
-add_filter( 'rank_math/opengraph/facebook/og_description', 'myathletik_rank_math_sportswear_description', 22 );
-add_filter( 'rank_math/opengraph/twitter/twitter_description', 'myathletik_rank_math_sportswear_description', 22 );
+add_filter( 'rank_math/frontend/description', 'myathletik_rank_math_category_description', 22 );
+add_filter( 'rank_math/opengraph/facebook/og_description', 'myathletik_rank_math_category_description', 22 );
+add_filter( 'rank_math/opengraph/twitter/twitter_description', 'myathletik_rank_math_category_description', 22 );
 
 /**
  * Use each approved technical content cover for Open Graph and Twitter cards.
@@ -417,34 +424,33 @@ function myathletik_rank_math_knitted_fabrics_schema_description( $data ) {
 add_filter( 'rank_math/json_ld', 'myathletik_rank_math_knitted_fabrics_schema_description', 105 );
 
 /**
- * Keep the Sportswear WebPage entity aligned with the code-first category metadata.
+ * Keep code-first category WebPage entities aligned with category metadata.
  *
  * @param array $data Rank Math JSON-LD entities.
  * @return array
  */
-function myathletik_rank_math_sportswear_schema_metadata( $data ) {
-	if (
-		! is_page( 'sportswear-manufacturer' ) ||
-		! is_array( $data ) ||
-		empty( $data['WebPage'] ) ||
-		! is_array( $data['WebPage'] )
-	) {
+function myathletik_rank_math_category_schema_metadata( $data ) {
+	if ( ! is_array( $data ) || empty( $data['WebPage'] ) || ! is_array( $data['WebPage'] ) ) {
 		return $data;
 	}
 
-	$category = myathletik_get_product_category_data( 'sportswear-manufacturer' );
-
-	if ( ! empty( $category['seo_title'] ) ) {
-		$data['WebPage']['name'] = $category['seo_title'];
-	}
-
-	if ( ! empty( $category['meta_description'] ) ) {
-		$data['WebPage']['description'] = $category['meta_description'];
+	foreach ( array( 'sportswear-manufacturer', 'underwear-manufacturer' ) as $slug ) {
+		if ( ! is_page( $slug ) ) {
+			continue;
+		}
+		$category = myathletik_get_product_category_data( $slug );
+		if ( ! empty( $category['seo_title'] ) ) {
+			$data['WebPage']['name'] = $category['seo_title'];
+		}
+		if ( ! empty( $category['meta_description'] ) ) {
+			$data['WebPage']['description'] = $category['meta_description'];
+		}
+		break;
 	}
 
 	return $data;
 }
-add_filter( 'rank_math/json_ld', 'myathletik_rank_math_sportswear_schema_metadata', 105 );
+add_filter( 'rank_math/json_ld', 'myathletik_rank_math_category_schema_metadata', 105 );
 
 /**
  * Keep the publisher entity aligned with the public company details.

@@ -99,13 +99,14 @@ function myathletik_aux_image( $filename ) {
 /**
  * Get the product category page configuration.
  *
- * SEO field truth source (SEO-IMP-011 / P3): for five garment categories
- * (Underwear, Outdoor, Merino, Silk, Sports Accessories), the production
+ * SEO field truth source (SEO-IMP-011 / P3): for four garment categories
+ * (Outdoor, Merino, Silk, Sports Accessories), the production
  * <title> and meta description come from Rank Math DB fields (canonical text:
- * seo-tags.md). For `knitted-fabrics-manufacturer` (`meta_description`) and
- * `sportswear-manufacturer` (`seo_title` and `meta_description`), filters in
- * `rank-math.php` (auto-loaded by Rank Math) override frontend, OG/Twitter,
- * and WebPage Schema output from this file while keeping DB fields in sync.
+ * seo-tags.md). For `knitted-fabrics-manufacturer` (`meta_description`),
+ * `sportswear-manufacturer`, and `underwear-manufacturer` (`seo_title` and
+ * `meta_description`), filters in `rank-math.php` (auto-loaded by Rank Math)
+ * override frontend, OG/Twitter, and WebPage Schema output from this file
+ * while keeping DB fields in sync.
  *
  * @return array
  */
@@ -371,8 +372,8 @@ function myathletik_product_category_data() {
 		),
 		'underwear-manufacturer' => array(
 			'title'            => __( 'Underwear', 'myathletik-child' ),
-			'seo_title'        => __( 'Underwear Manufacturer | Athletik Clothing', 'myathletik-child' ),
-			'meta_description' => __( 'Underwear manufacturer for FLATLOCK, ACTIVESEAM, bonded-welded, microfiber, merino wool, and technical OEM/ODM underwear programs.', 'myathletik-child' ),
+			'seo_title'        => __( "Underwear Manufacturer China — Men's & Women's | Athletik", 'myathletik-child' ),
+			'meta_description' => __( "China OEM underwear manufacturer for men's boxer briefs, women's briefs & thermal base layers. FLATLOCK, ACTIVESEAM & seamless knit, Merino wool, MOQ 500.", 'myathletik-child' ),
 			'h1'               => __( 'Underwear Manufacturer', 'myathletik-child' ),
 			'old_url'          => '/products/underwear/',
 			'social_image'        => 'underwear/social-share-1200x627.jpg',
@@ -576,7 +577,7 @@ function myathletik_product_category_data() {
 				myathletik_related_link( __( 'Sportswear Manufacturer', 'myathletik-child' ), '/sportswear-manufacturer/' ),
 				myathletik_related_link( __( 'Merino Wool Manufacturer', 'myathletik-child' ), '/merino-wool-manufacturer/' ),
 				myathletik_related_link( __( 'FLATLOCK vs OVERLOCK Guide', 'myathletik-child' ), '/flatlock-vs-overlock-technical-knitwear/' ),
-				myathletik_related_link( __( 'Technical Knitwear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
+				myathletik_related_link( __( 'Activewear & Sportswear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
 				myathletik_related_link( __( 'Our Services', 'myathletik-child' ), '/services/' ),
 			),
 		),
