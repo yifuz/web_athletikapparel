@@ -199,7 +199,7 @@ add_filter( 'rank_math/opengraph/twitter/twitter_description', 'myathletik_rank_
  * @return string
  */
 function myathletik_rank_math_code_category_field( $field, $fallback ) {
-	foreach ( array( 'sportswear-manufacturer', 'underwear-manufacturer' ) as $slug ) {
+	foreach ( array( 'sportswear-manufacturer', 'underwear-manufacturer', 'sports-accessories-manufacturer' ) as $slug ) {
 		if ( ! is_page( $slug ) ) {
 			continue;
 		}
@@ -434,7 +434,7 @@ function myathletik_rank_math_category_schema_metadata( $data ) {
 		return $data;
 	}
 
-	foreach ( array( 'sportswear-manufacturer', 'underwear-manufacturer' ) as $slug ) {
+	foreach ( array( 'sportswear-manufacturer', 'underwear-manufacturer', 'sports-accessories-manufacturer' ) as $slug ) {
 		if ( ! is_page( $slug ) ) {
 			continue;
 		}

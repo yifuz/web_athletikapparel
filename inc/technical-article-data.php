@@ -835,7 +835,7 @@ function myathletik_technical_article_data() {
 				),
 				array(
 					'label' => __( 'Athletik Clothing knitted fabrics selection library', 'myathletik-child' ),
-					'url'   => 'https://www.athletikapparel.com/knitted-fabrics-manufacturer/#merino-fabric-examples',
+					'url'   => 'https://www.athletikapparel.com/knitted-fabrics-manufacturer/#fabric-library',
 				),
 			),
 		),

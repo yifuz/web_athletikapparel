@@ -99,12 +99,12 @@ function myathletik_aux_image( $filename ) {
 /**
  * Get the product category page configuration.
  *
- * SEO field truth source (SEO-IMP-011 / P3): for four garment categories
- * (Outdoor, Merino, Silk, Sports Accessories), the production
- * <title> and meta description come from Rank Math DB fields (canonical text:
- * seo-tags.md). For `knitted-fabrics-manufacturer` (`meta_description`),
- * `sportswear-manufacturer`, and `underwear-manufacturer` (`seo_title` and
- * `meta_description`), filters in `rank-math.php` (auto-loaded by Rank Math)
+ * SEO field truth source (SEO-IMP-011 / P3): for three garment categories
+ * (Outdoor, Merino, Silk), the production <title> and meta description come
+ * from Rank Math DB fields (canonical text: seo-tags.md). For
+ * `knitted-fabrics-manufacturer` (`meta_description`), `sportswear-manufacturer`,
+ * `underwear-manufacturer`, and `sports-accessories-manufacturer` (`seo_title`
+ * and `meta_description`), filters in `rank-math.php` (auto-loaded by Rank Math)
  * override frontend, OG/Twitter, and WebPage Schema output from this file
  * while keeping DB fields in sync.
  *
@@ -753,7 +753,7 @@ function myathletik_product_category_data() {
 				myathletik_related_link( __( 'Sportswear Manufacturer', 'myathletik-child' ), '/sportswear-manufacturer/' ),
 				myathletik_related_link( __( 'Merino Wool Manufacturer', 'myathletik-child' ), '/merino-wool-manufacturer/' ),
 				myathletik_related_link( __( 'FLATLOCK vs OVERLOCK Guide', 'myathletik-child' ), '/flatlock-vs-overlock-technical-knitwear/' ),
-				myathletik_related_link( __( 'Technical Knitwear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
+				myathletik_related_link( __( 'Activewear & Sportswear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
 				myathletik_related_link( __( 'Garment Quality Control Checklist', 'myathletik-child' ), '/garment-quality-control-checklist/' ),
 				myathletik_related_link( __( 'Our Services', 'myathletik-child' ), '/services/' ),
 			),
@@ -1122,7 +1122,7 @@ function myathletik_product_category_data() {
 				myathletik_related_link( __( 'Underwear Manufacturer', 'myathletik-child' ), '/underwear-manufacturer/' ),
 				myathletik_related_link( __( 'Outdoor Clothing Manufacturer', 'myathletik-child' ), '/outdoor-clothing-manufacturer/' ),
 				myathletik_related_link( __( 'FLATLOCK vs OVERLOCK Guide', 'myathletik-child' ), '/flatlock-vs-overlock-technical-knitwear/' ),
-				myathletik_related_link( __( 'Technical Knitwear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
+				myathletik_related_link( __( 'Activewear & Sportswear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
 				myathletik_related_link( __( 'Garment Quality Control Checklist', 'myathletik-child' ), '/garment-quality-control-checklist/' ),
 				myathletik_related_link( __( 'Our Services', 'myathletik-child' ), '/services/' ),
 			),
@@ -1291,7 +1291,7 @@ function myathletik_product_category_data() {
 				myathletik_related_link( __( 'Merino Wool Manufacturer', 'myathletik-child' ), '/merino-wool-manufacturer/' ),
 				myathletik_related_link( __( 'Underwear Manufacturer', 'myathletik-child' ), '/underwear-manufacturer/' ),
 				myathletik_related_link( __( 'FLATLOCK vs OVERLOCK Guide', 'myathletik-child' ), '/flatlock-vs-overlock-technical-knitwear/' ),
-				myathletik_related_link( __( 'Technical Knitwear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
+				myathletik_related_link( __( 'Activewear & Sportswear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
 				myathletik_related_link( __( 'Garment Quality Control Checklist', 'myathletik-child' ), '/garment-quality-control-checklist/' ),
 				myathletik_related_link( __( 'Our Services', 'myathletik-child' ), '/services/' ),
 			),
@@ -1491,14 +1491,14 @@ function myathletik_product_category_data() {
 			'related'          => array(
 				myathletik_related_link( __( 'Sportswear Manufacturer', 'myathletik-child' ), '/sportswear-manufacturer/' ),
 				myathletik_related_link( __( 'Underwear Manufacturer', 'myathletik-child' ), '/underwear-manufacturer/' ),
-				myathletik_related_link( __( 'Technical Knitwear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
+				myathletik_related_link( __( 'Activewear & Sportswear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
 				myathletik_related_link( __( 'Our Services', 'myathletik-child' ), '/services/' ),
 			),
 		),
 		'sports-accessories-manufacturer' => array(
 			'title'            => __( 'Sports Accessories', 'myathletik-child' ),
-			'seo_title'        => __( 'Sports Accessories Manufacturer | Athletik Clothing', 'myathletik-child' ),
-			'meta_description' => __( 'Sports accessories manufacturer for balaclavas, gloves, liners, technical knit accessories, and OEM/ODM outdoor performance accessory programs.', 'myathletik-child' ),
+			'seo_title'        => __( 'Custom Sports Accessories Manufacturer China | Athletik', 'myathletik-child' ),
+			'meta_description' => __( 'China OEM sports accessories manufacturer for custom neck gaiters, balaclavas, ski masks, beanies, glove liners & arm sleeves. FLATLOCK/Merino, MOQ 500.', 'myathletik-child' ),
 			'h1'               => __( 'Sports Accessories Manufacturer', 'myathletik-child' ),
 			'old_url'          => '/products/sports-accessories/',
 			'social_image'        => 'sports accessories/social-share-1200x627.jpg',
@@ -1684,7 +1684,7 @@ function myathletik_product_category_data() {
 				myathletik_related_link( __( 'Outdoor Clothing Manufacturer', 'myathletik-child' ), '/outdoor-clothing-manufacturer/' ),
 				myathletik_related_link( __( 'Sportswear Manufacturer', 'myathletik-child' ), '/sportswear-manufacturer/' ),
 				myathletik_related_link( __( 'FLATLOCK vs OVERLOCK Guide', 'myathletik-child' ), '/flatlock-vs-overlock-technical-knitwear/' ),
-				myathletik_related_link( __( 'Technical Knitwear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
+				myathletik_related_link( __( 'Activewear & Sportswear Tech Pack Guide', 'myathletik-child' ), '/technical-knitwear-tech-pack-guide/' ),
 				myathletik_related_link( __( 'Garment Quality Control Checklist', 'myathletik-child' ), '/garment-quality-control-checklist/' ),
 				myathletik_related_link( __( 'Our Services', 'myathletik-child' ), '/services/' ),
 			),

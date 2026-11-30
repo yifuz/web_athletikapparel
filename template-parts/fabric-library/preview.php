@@ -45,5 +45,5 @@ $library_url = home_url( '/knitted-fabrics-manufacturer/' );
 			</li>
 		<?php endforeach; ?>
 	</ul>
-	<a class="ma-fabric-preview__all" href="<?php echo esc_url( $library_url . '#merino-fabric-examples' ); ?>"><?php echo esc_html( sprintf( _n( 'View the %d fabric reference', 'View all %d fabric references', count( $fabrics ), 'myathletik-child' ), count( $fabrics ) ) ); ?><span aria-hidden="true"> →</span></a>
+	<a class="ma-fabric-preview__all" href="<?php echo esc_url( $library_url . '#fabric-library' ); ?>"><?php echo esc_html( sprintf( _n( 'View the %d fabric reference', 'View all %d fabric references', count( $fabrics ), 'myathletik-child' ), count( $fabrics ) ) ); ?><span aria-hidden="true"> →</span></a>
 </div>

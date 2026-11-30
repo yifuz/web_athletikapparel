@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<li><strong>Recycled Polyester / Spandex:</strong> Available where sustainability goals require recycled content (with GRS chain-of-custody documentation confirmed per order).</li>
 	</ul>
 
-	<p>The six examples below highlight distinct weight and elastane profiles from Athletik's <a href="<?php echo esc_url( home_url( '/knitted-fabrics-manufacturer/#merino-fabric-examples' ) ); ?>">knitted fabric selection library</a>:</p>
+	<p>The six examples below highlight distinct weight and elastane profiles from Athletik's <a href="<?php echo esc_url( home_url( '/knitted-fabrics-manufacturer/#fabric-library' ) ); ?>">knitted fabric selection library</a>:</p>
 
 	<div class="ma-technical-article__table-wrap" role="region" aria-label="Representative activewear and compression fabric references from 160 to 310 GSM" tabindex="0">
 		<table>
@@ -180,5 +180,5 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<li><strong>Private-label execution:</strong> Main labels, care labels, hangtags, SCREENPRINT or heat-transfer branding, and custom packaging are developed for approved custom orders—never ready-stock relabeling.</li>
 	</ul>
 
-	<p>Ready to review feasibility for a custom activewear or compression line? Explore our <a href="<?php echo esc_url( home_url( '/sportswear-manufacturer/' ) ); ?>">sportswear OEM/ODM capabilities</a>, browse reference specs in the <a href="<?php echo esc_url( home_url( '/knitted-fabrics-manufacturer/#merino-fabric-examples' ) ); ?>">knitted fabric selection library</a>, review our <a href="<?php echo esc_url( home_url( '/services/' ) ); ?>">production workflow</a>, or <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">contact our team</a> with your tech pack and planned quantities.</p>
+	<p>Ready to review feasibility for a custom activewear or compression line? Explore our <a href="<?php echo esc_url( home_url( '/sportswear-manufacturer/' ) ); ?>">sportswear OEM/ODM capabilities</a>, browse reference specs in the <a href="<?php echo esc_url( home_url( '/knitted-fabrics-manufacturer/#fabric-library' ) ); ?>">knitted fabric selection library</a>, review our <a href="<?php echo esc_url( home_url( '/services/' ) ); ?>">production workflow</a>, or <a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">contact our team</a> with your tech pack and planned quantities.</p>
 </section>

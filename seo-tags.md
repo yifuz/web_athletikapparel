@@ -106,10 +106,10 @@ Knitted fabrics manufacturer for performance, thermal, stretch, Merino wool,
 and recycled knit programs. Custom development for B2B apparel buyers.
 
 ### Sports Accessories  (/sports-accessories-manufacturer/)
-**SEO Title:** Sports Accessories Manufacturer | Athletik Clothing
+**SEO Title:** Custom Sports Accessories Manufacturer China | Athletik
 **Meta Description:**
-Technical knit sports accessories manufacturer — balaclavas, gloves & liners
-with performance fabrics and FLATLOCK construction. Full-package OEM. Get a quote.
+China OEM sports accessories manufacturer for custom neck gaiters, balaclavas,
+ski masks, beanies, glove liners & arm sleeves. FLATLOCK/Merino, MOQ 500.
 
 ================================================================
 ## Services  (/services/)
@@ -313,8 +313,8 @@ NOT filenames, NOT "image1". Describe what's shown + relevant keyword.
 | 页面 | 生产 Meta 的实际来源 |
 |---|---|
 | 首页 `/` | `functions.php` 的 `myathletik_home_seo_title()` / `myathletik_home_seo_description()`（首页 Rank Math 描述字段仍保持为空，防止输出两个 description 标签；Title 由 `myathletik_sync_home_rank_math_title()` 同步至数据库，OG/Twitter/WebPage Schema 由 `rank-math.php` 同步） |
-| Sportswear、Underwear 品类页 | `inc/product-category-data.php` 的 `seo_title` / `meta_description` + `rank-math.php` 过滤器（代码优先覆盖前端、OG/Twitter 与 WebPage Schema；Rank Math 后台数据库字段保持同步作兜底） |
-| 四个服装品类页（Outdoor、Merino、Silk、Sports Accessories） | **仅** Rank Math 后台字段（数据库）。`inc/product-category-data.php` 里的 `seo_title` / `meta_description` 不参与生产输出，改它们无效 |
+| Sportswear、Underwear、Sports Accessories 品类页 | `inc/product-category-data.php` 的 `seo_title` / `meta_description` + `rank-math.php` 过滤器（代码优先覆盖前端、OG/Twitter 与 WebPage Schema；Rank Math 后台数据库字段保持同步作兜底） |
+| 三个服装品类页（Outdoor、Merino、Silk） | **仅** Rank Math 后台字段（数据库）。`inc/product-category-data.php` 里的 `seo_title` / `meta_description` 不参与生产输出，改它们无效 |
 | Knitted Fabrics 品类页 | `inc/product-category-data.php` 的 `meta_description`（唯一例外）。主题 `rank-math.php` 的过滤器用它覆盖前端、OG/Twitter 和 WebPage Schema 描述 |
 | 全部技术指南（10 篇）+ `/technical-guides/` Hub | `inc/technical-article-data.php` 的 `seo_title` / `meta_description`。`functions.php` 的 init 钩子把它们写入 Rank Math 数据库字段，`rank-math.php` 过滤器再从同一份数据覆盖输出 |
 | Services、About、Contact、Sustainability | **仅** Rank Math 后台字段（数据库），代码中没有对应字段 |
