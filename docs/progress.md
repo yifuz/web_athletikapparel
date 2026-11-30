@@ -9,14 +9,14 @@
 - **GEO**：宽泛采购问题中的独立佐证仍是主要缺口。已发布的买家公开名单、Sportswear 证据及现有样本见 [GEO 工作台](geo/GEO.md)；已上线不代表已被 AI 引用或推荐。
 - **询盘来源**：2026-11-18 已在首页、联系页和七个类目页上线可多选的客户自报来源，同时更新 Privacy Policy。2026-11-25 经只读 163 邮箱核验，确认 `11-20` 与 `11-25` 两单真实官网表单通知均正常进入 `INBOX` 并完整显示该自报来源字段（零 PII 落盘）。
 - **SEO**：既有页面和观察窗口以 [SEO 工作台](seo/README.md) 及 [V2 Backlog](seo/v2-backlog.md) 为准。2026-11-30 提前执行原定 12-01 的 7 URL `seo-clash url-inspect` 复查，7/7 全部 `PASS / Submitted and indexed`（全站 8/8 Product Showcase 全收录，Tech Pack 指南、首页 `/`、`/sportswear-manufacturer/` 与 `/underwear-manufacturer/` 均确认在最近部署后完成重抓，明细见 [GSC Log](seo/gsc-data-log.md)）。下一窗口为 Services 常规复查（`12-10` 起）与全站 21–28 天正式 SERP/GSC 复盘（`12-18～24`）。
-- **对外账号**：官网、当前 Instagram 和 LinkedIn 纳入 GEO；公开发布仍需对应授权。YouTube 账号不由所有者管理。
+- **对外账号**：聚焦官网与高价值第三方/行业权威背书；2026-11-28 已拍板**永久停产社媒静态图文包**，Instagram 与 LinkedIn 仅作买家背调的极轻量门面（仅手头已有车间/产品实拍短视频时顺手转发，公开发布仍需授权，详录见 [publishing-log.md](geo/distribution/publishing-log.md)）。YouTube 账号不由所有者管理。
 - **隐私与询盘**：当前 Privacy Policy 见[批准文本](privacy/policy-draft.md)，其他同意与营销边界见 [privacy 目录](privacy/)。不把来源未知的询盘推断为某一渠道的成果。
 
 ## 接下来的工作
 
 1. **站外权威跟进**：**OS Hub 工厂档案（`CN2021314PF2M92`，原 Claim `#6327`）已于 2026-11-26 经所有者确认认领成功并完成认领后资料编辑保存**；继续等待 Merrow、Woolmark、SourceReady 回邮（11-25 查邮暂未见回复）及 `athletik.com.cn` 旧门牌修复。
 2. **下一高 ROI 资产方向（基于 11-27 全站 190 词摸底）**：P3（`/` + `/sportswear-manufacturer/`）、P1（Sportswear 8 条去绿幕视频）及 **`/underwear-manufacturer/`（US 320/月、$5.10 CPC、KD 0）SEO 元数据升级**已分别于 `11-27`～`11-28` 上线生产并完成重抓；下一步高性价比重点为 `/underwear-manufacturer/` 补充 1–2 款男女功能内衣实拍 Showcase（待所有者找齐确切面料款），`Merino`、`Outdoor`、`Knitted Fabrics` 主词正确保持稳态，`Silk Wear` 放最末。
-3. **近期观察窗口**：`12-01` 7 URL GSC 索引复查已提前于 `11-30` 完成（7/7 PASS），**待所有者提供 `11-23` 车间短视频帖 7 日后台数据后完成社媒对照收尾**；`2026-12-10` 起 Services 月度索引复查；**`2026-12-18～24` 完整窗口复盘**（10 篇技术指南 + Sportswear/Underwear 升级 + 49 款面料图满 21～28 天后跑正式 SERP/GSC 复盘）。
+3. **近期观察窗口**：`12-01` 7 URL GSC 索引复查已提前于 `11-30` 完成（7/7 PASS）；`11-23` 车间短视频帖 7 日后台数据按需补录或跳过（不作卡点）；`2026-12-10` 起 Services 月度索引复查；**`2026-12-18～24` 完整窗口复盘**（10 篇技术指南 + Sportswear/Underwear 升级 + 49 款面料图满 21～28 天后跑正式 SERP/GSC 复盘）。
 
 ## 2026-12 当月工作流水账（按日追加，严禁抹除，月底归档为 `archive/progress-2026-12.md`）
 
@@ -25,6 +25,7 @@
 | 日期 | 领域 | 完成事项与核心结果 | 证据 / 详录入口 |
 |---|---|---|---|
 | 2026-11-30 | SEO / 文档治理 | 完成 2026-11 整月 46 条流水账原样归档至 `docs/archive/progress-2026-11.md` 并更新历月导航；提前执行 12-01 轻量 7 URL `seo-clash url-inspect` 复查，7/7 全部 `PASS / Submitted and indexed`（3 款新 Sportswear Showcase 已收录，全站 Showcase 8/8；Tech Pack、首页、Sportswear、Underwear 4 个升级页均确认在部署后完成重抓）；`11-23` 车间短视频帖 7 日后台数据待所有者提供后收尾对照 | [`progress-2026-11.md`](archive/progress-2026-11.md) · [`gsc-data-log.md`](seo/gsc-data-log.md) |
+| 2026-11-30 | GEO / 文档治理 | 2026-12 全局参谋窗开局：将 11-28 拍板的“永久停产高成本社媒静态图文包、LinkedIn/IG 仅作极轻量门面”纪律同步写入 `AGENTS.md`、`docs/geo/GEO.md` 与 `docs/progress.md`，仅本地提交（不部署、不推送） | [`AGENTS.md`](../AGENTS.md) · [`GEO.md`](geo/GEO.md) · [`publishing-log.md`](geo/distribution/publishing-log.md) |
 
 ## 使用与维护
 

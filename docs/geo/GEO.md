@@ -1,6 +1,6 @@
 # Athletik Clothing GEO 工作台
 
-> 更新：2026-11-26。这里维护当前判断、少量行动及月度摘要。早期诊断、样本和原计划完整保存在[历史快照](../archive/GEO-history-2026-11-18.md)，其中的旧待办不自动视为当前任务。
+> 更新：2026-11-30。这里维护当前判断、少量行动及月度摘要。早期诊断、样本和原计划完整保存在[历史快照](../archive/GEO-history-2026-11-18.md)，其中的旧待办不自动视为当前任务。
 
 ## 当前判断
 
@@ -19,7 +19,7 @@
 | C07 接缝对照 | 暂缺同面料实物样本，待样本及公开许可具备后再推进。 |
 | 功能针织测试指南 | 已完成[机会核查](testing/performance-knit-testing-guide-opportunity-2026-11-17.md)，属于候选；页面位置与正文尚未获批准。 |
 
-Bing AI Performance 本轮按所有者决定暂缓；YouTube 账号不由所有者管理。Instagram 和当前 LinkedIn 可规划内容，每次公开发布需授权（11-20 已发布 Sportswear 采购证据双端 Feed 帖）。Merrow 与 Woolmark 外联已于 2026-11-20 重启发送，等待回复。
+Bing AI Performance 本轮按所有者决定暂缓；YouTube 账号不由所有者管理。**社媒纪律（2026-11-28 拍板）**：基于 `11-20` 静态图文包 7 日实测（LinkedIn 18 imp / 1 visitor、IG 17 views / 0% 非粉 / 0 互动点击，详录见 [publishing-log.md](distribution/publishing-log.md)），**永久停产高成本社媒静态图文包**；当前 Instagram 与 LinkedIn 仅作买家背调核验企业活跃度的极轻量门面（仅在手头已有车间/产品实拍短视频时顺手转发，每次公开发布仍需授权，不把社媒当获客主渠道）。Merrow 与 Woolmark 外联已于 2026-11-20 重启发送，等待回复。
 
 ## 月度摘要：只记录可用信息
 
