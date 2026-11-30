@@ -11,7 +11,8 @@
 | [`progress-2026-08.md`](progress-2026-08.md) | 2026 年 8 月：Privacy Policy、Consent/Google Ads、GEO Baseline v1、Technical Guides 上线、七国关键词研究与 SEO V1/V2 启动（73 条） |
 | [`progress-2026-09.md`](progress-2026-09.md) | 2026 年 9 月：七品类采购决策增强、Program Fit、Top 5 与 ACTIVESEAM 指南上线、首页图片交付优化、Sportswear Lookbook、Google Ads 与 163 邮箱 P0 快照（92 条） |
 | [`progress-2026-10.md`](progress-2026-10.md) | 2026 年 10 月：9 月基线与 Day 28 复盘、Cookiebot 修复、GSC Generative AI 对比、ChatGPT/Google AI 复测、C06 示范与 C08 增补、四品类模块增强（含全月速查表 + 下旬详录） |
-| **2026-11（当月活跃）** | 见 [`docs/progress.md`](../progress.md#2026-11-当月工作流水账按日追加严禁抹除月底归档为-archiveprogress-2026-11md)（月底归档为 `progress-2026-11.md`） |
+| [`progress-2026-11.md`](progress-2026-11.md) | 2026 年 11 月：地址更正、OS Hub 认领、Flywheel SSH、10 篇技术指南、Product Showcase 双层展厅与视频、49 款面料实拍图、190 词调研与首页/Sportswear/Underwear 元数据升级（46 条） |
+| **2026-12（当月活跃）** | 见 [`docs/progress.md`](../progress.md#2026-12-当月工作流水账按日追加严禁抹除月底归档为-archiveprogress-2026-12md)（月底归档为 `progress-2026-12.md`） |
 
 ## 2. 专题与全量历史快照
 

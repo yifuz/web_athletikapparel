@@ -1,6 +1,6 @@
 # 项目进度月度归档：2026-09
 
-> 📅 **按月进度导航**：[2026-07](progress-2026-07.md) · [2026-08](progress-2026-08.md) · [2026-09](progress-2026-09.md) · [2026-10](progress-2026-10.md) · [2026-11（当月活跃）](../progress.md)
+> 📅 **按月进度导航**：[2026-07](progress-2026-07.md) · [2026-08](progress-2026-08.md) · [2026-09](progress-2026-09.md) · [2026-10](progress-2026-10.md) · [2026-11](progress-2026-11.md) · [2026-12（当月活跃）](../progress.md)
 
 > 本文件原样归档 2026 年 9 月（七品类采购决策增强、Program Fit、Top 5 与 ACTIVESEAM 指南上线、首页图片交付优化、Sportswear Lookbook、Google Ads 与 163 邮箱 P0 快照）全部 92 条里程碑记录。
 

@@ -1,6 +1,6 @@
 # 项目进度月度归档：2026-08
 
-> 📅 **按月进度导航**：[2026-07](progress-2026-07.md) · [2026-08](progress-2026-08.md) · [2026-09](progress-2026-09.md) · [2026-10](progress-2026-10.md) · [2026-11（当月活跃）](../progress.md)
+> 📅 **按月进度导航**：[2026-07](progress-2026-07.md) · [2026-08](progress-2026-08.md) · [2026-09](progress-2026-09.md) · [2026-10](progress-2026-10.md) · [2026-11](progress-2026-11.md) · [2026-12（当月活跃）](../progress.md)
 
 > 本文件原样归档 2026 年 8 月（Privacy Policy、Consent/Google Ads、GEO Baseline v1、Technical Guides 上线、七国关键词研究与 SEO V1/V2 启动）全部 73 条里程碑记录。
 

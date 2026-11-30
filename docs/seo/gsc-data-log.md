@@ -26,6 +26,23 @@
 
 > 2026-08 至 2026-10 完整历史记录已原样归档至 [docs/archive/gsc-data-log-history-2026-08-to-10.md](../archive/gsc-data-log-history-2026-08-to-10.md)。
 
+## 2026-11-30（12-01 轻量复查提前执行）：7 URL 索引与部署后重抓核验
+
+只读复查（`seo-clash url-inspect` v0.2.36，`sc-domain:athletikapparel.com`）；未改网站、未重复提交索引请求。7/7 全部 `INDEXING_ALLOWED`、`pageFetchState=SUCCESSFUL`、`robotsTxtState=ALLOWED`、`crawledAs=MOBILE`。
+
+| URL | Verdict / Coverage | Canonical (Google / User) | Last Crawl (UTC) | Last Crawl (UTC+8) | Rich Results | 部署后重抓判断 |
+|---|---|---|---|---|---|---|
+| `/product-showcase/womens-silver-yarn-thermal-set/` | `PASS / Submitted and indexed` | 一致 | `2026-11-26T09:12:24Z` | `2026-11-26 17:12:24` | `Breadcrumbs PASS` | 11-26 首发已收录（11-27 补视频待自然重抓，无需重复提交） |
+| `/product-showcase/womens-leaf-jacquard-yoga-set/` | `PASS / Submitted and indexed` | 一致 | `2026-11-26T09:14:25Z` | `2026-11-26 17:14:25` | `Breadcrumbs PASS` | 同上（全站 8/8 Showcase 全收录） |
+| `/product-showcase/womens-high-vis-cycling-jacket/` | `PASS / Submitted and indexed` | 一致 | `2026-11-26T09:14:25Z` | `2026-11-26 17:14:25` | `Breadcrumbs PASS` | 同上 |
+| `/technical-knitwear-tech-pack-guide/` | `PASS / Submitted and indexed` | 一致 | `2026-11-25T08:42:07Z` | `2026-11-25 16:42:07` | `Breadcrumbs PASS` | **已越过 11-20 标题升级与 11-24 新版式**（11-25 复查时原停在 11-19） |
+| `/` | `PASS / Submitted and indexed` | 一致 | `2026-11-28T08:33:18Z` | `2026-11-28 16:33:18` | — | **晚于 11-27 14:42 P3 升级与 15:26 深链上线**，已重抓新版 |
+| `/sportswear-manufacturer/` | `PASS / Submitted and indexed` | 一致 | `2026-11-27T07:23:51Z` | `2026-11-27 15:23:51` | — | **晚于 11-27 14:42–14:59 P3 升级部署**，已重抓新版 |
+| `/underwear-manufacturer/` | `PASS / Submitted and indexed` | 一致 | `2026-11-28T01:31:39Z` | `2026-11-28 09:31:39` | — | **晚于 11-28 09:25 `eb346a4` 部署（4 分钟后即抓取）**，已重抓新版 |
+
+- 7/7 全部 `PASS / Submitted and indexed` 且 Google/User Canonical 一致、移动端抓取正常；全站 Product Showcase 已达 8/8 全收录。
+- 4 个元数据和正文升级页（Tech Pack 指南、首页 `/`、`/sportswear-manufacturer/`、`/underwear-manufacturer/`）的 `lastCrawlTime` 均晚于各自上线部署时间，确认 Google 已完成部署后重抓；转入 `2026-12-18～24` 满 21～28 天窗口做正式效果复盘。
+
 ## 2026-11-27：GSC 截至 11-24 快照、4 URL 请求索引与 190 词美国摸底
 
 - **GSC 索引请求（所有者 `2026-11-26` 操作）**：已为 4 个 URL 提交编制索引请求——`/product-showcase/womens-silver-yarn-thermal-set/`、`/product-showcase/womens-leaf-jacquard-yoga-set/`、`/product-showcase/womens-high-vis-cycling-jacket/`、`/technical-knitwear-tech-pack-guide/`（待 `12-01` 轻量复查抓取状态）。
