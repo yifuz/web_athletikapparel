@@ -175,7 +175,18 @@ get_header();
 				<div><p class="ma-pl-eyebrow"><?php echo esc_html( $product['options']['eyebrow'] ?? 'Development options' ); ?></p><h2 id="ma-pl-development-title"><?php echo esc_html( $product['options']['title'] ?? 'Build around your product brief' ); ?></h2></div>
 				<p><?php echo esc_html( $product['options']['intro'] ); ?></p>
 			</div>
-			<div class="ma-pl-options">
+			<?php
+			$max_option_items = 0;
+			foreach ( $product['options']['groups'] as $group ) {
+				if ( ! empty( $group['items'] ) && is_array( $group['items'] ) ) {
+					$max_option_items = max( $max_option_items, count( $group['items'] ) );
+				}
+			}
+			$option_style_attr = $max_option_items > 0
+				? sprintf( ' style="--ma-pl-option-rows: %d; --ma-pl-option-items: %d;"', $max_option_items + 2, $max_option_items )
+				: '';
+			?>
+			<div class="ma-pl-options"<?php echo $option_style_attr; ?>>
 				<?php foreach ( $product['options']['groups'] as $group ) : ?>
 					<article class="ma-pl-option-card">
 						<h3><?php echo esc_html( $group['title'] ); ?></h3>
