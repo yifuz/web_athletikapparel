@@ -1,25 +1,21 @@
-# HY214044 男款 Merino Wool Boxer Brief 本地验收
+# HY214044 男款 Merino Wool Boxer Brief 生产部署简报
 
-- 2026-12-01 在 LocalWP 新增第 9 款 OEM Product Showcase，详情页 `/product-showcase/mens-merino-wool-boxer-brief/`，页面 ID `101`。
-- 样品规格为 `HY214044`、`100% Merino wool`、`180 GSM`。样品文案采用已确认的外观，`FLATLOCK` 和 `ACTIVESEAM` 仅列为 OEM 选项。标准 MOQ 为 `500 pieces per style`。
-- 代码范围为 `inc/product-example-data.php`、`templates/product-showcase.php`、`templates/product-example.php`。
+- 日期：2026-12-01。提交：`c2ed3e4`（已部署生产，暂保留本地提交未 `git push`）。
+- 生产详情页：`/product-showcase/mens-merino-wool-boxer-brief/`（**生产页面 ID `125`**，`publish`，`2026-12-01 04:58:57 UTC`）；既有 9 页（Hub `105` + 旧 8 款 `106/107/109/111/113/121/122/123`）ID 与发布日期全部不变，二次执行 `setup(true)` 返回 `changed=false`。
+- 样品事实：`HY214044`、`100% Merino wool`、`180 GSM`，`FLATLOCK`/`ACTIVESEAM` 仅列 OEM 选项，标准 MOQ `500 pieces per style`；`/underwear-manufacturer/` 零改动（守住 `11-28` 观察窗）。
 
-## 媒体清单
+## 部署清单与私有备份
 
-实际图片目录为 `D:\B-视频素材\Google_Omni_素材\2026-9-12 6件男装和13件女装\2 男羊毛短裤_AI精修对比\`。三个源文件名均与执行单一致。
-下列 8 个文件共 3,159,919 字节，位于 `wp-content/uploads/myathletik-theme/assets/images/product-examples/mens-merino-wool-boxer-brief/`。
+- **私有备份**：`C:\Users\Administrator\.ssh\athletik-deploy-backups\2026-12-01-c2ed3e4-underwear-showcase\`（含 3 PHP 原文件、`showcase-pages-before/after.json` 与 `manifest.json`）。
+- **代码（3 PHP，远端 `php -l` 与 SHA-256 校验通过）**：`templates/product-example.php`、`templates/product-showcase.php`、`inc/product-example-data.php`。
+- **媒体（8 文件共 3,159,919 字节，传至 `uploads/myathletik-theme/assets/images/product-examples/mens-merino-wool-boxer-brief/`，SHA-256 全匹配）**：`front-1280.webp`、`front-640.webp`、`front-social.jpg`、`side-back-1280.webp`、`side-back-640.webp`、`back-view-1280.webp`、`back-view-640.webp`、`overview-1080.mp4`（`1920×1080` 24fps SDR，无音轨，`faststart`）。
 
-| 输出文件 | 规格 |
-|---|---|
-| `front-1280.webp`、`side-back-1280.webp`、`back-view-1280.webp` | 1280×720 |
-| `front-640.webp`、`side-back-640.webp`、`back-view-640.webp` | 640×360 |
-| `front-social.jpg` | 1280×720，JFIF，4:2:0 全范围（FFprobe `yuvj420p`） |
-| `overview-1080.mp4` | 1920×1080，H.264 `yuv420p` SDR，9.792 秒，无音轨，`faststart` |
+## LocalWP 与生产验收结果
 
-## LocalWP 验收
-
-- 3 个 PHP 文件语法通过。预检媒体数 147 → 155，零冲突。建页后复跑 `setup(true)` 得到 `changed=false`，总页和旧 8 个详情页的发布日期、修改日期和元数据均一致。
-- Playwright 1440px / 390px 均通过。总页 9 款、新品置顶，`Underwear (1)` 和货号搜索各返回同一款。详情页 HTTP 200、单一 H1、4 个缩略图满宽；三图可切换，7 张图片 HTTP 200，视频 HTTP 200 / 206 且弹窗实际播放。
-- Contact 的 Fluent Forms ID 3 下拉框预填 `Underwear`，正文预填 `HY214044 (180 GSM)`。验收到预填为止。
-- 旧半拉链摇粒绒 5 列页和女子骑行竖图 3 列页布局一致。Underwear 页主内容、SEO 元数据、数据库整页记录和元数据一致，预览区为 0。主内容比对排除了表单的动态 ID、nonce 和 honeypot 标签。
-- LocalWP 原 Apache 端口无法绑定，验收使用临时 Apache 端口，并通过临时本地路由复验标准本地域名 HTTP 200。生产 `11-28` 观察窗继续按原安排。本次交付为本地审核版本。
+- **LocalWP（ID `101`）**：`php -l`、预检 `147 → 155`、Playwright 1440/390px（9 款、置顶、`Underwear (1)` 筛选、`HY214044` 搜索、4 缩略图满宽、静音视频播放、Contact 预填）及回归全部通过。
+- **生产 HTTPS 验收（2026-12-01）**：
+  - 详情页裸 URL 与 `?nocache=1`：`HTTP 200`（`MISS, MISS`）、单一 H1、Title/Meta/Canonical/`index, follow`/OG 图、`ma-pl-thumbs--photos` 4 列类及 `Explore underwear manufacturing` 内链全部通过；
+  - 媒体 8/8 `200`（`front-social.jpg` GET 实收 `46221` 字节且 SHA-256 匹配；`overview-1080.mp4` `Range: bytes=0-1023` 返回 `HTTP 206`）；
+  - `/page-sitemap.xml`（裸 URL 与 `?nocache=1`）均已收录 `mens-merino-wool-boxer-brief`；
+  - `/underwear-manufacturer/`（无 `ma-pl-entry--underwear` 预览区）与 `/sportswear-manufacturer/` 均 `HTTP 200` 回归正常；
+  - 展厅总页 `/product-showcase/` 在 `?nocache=1` 下已实时显示 `Underwear (1)` 与 `9 product examples`，裸 URL 暂命中 Flywheel Varnish（`MISS, HIT`），可在 Flywheel 后台执行 Flush Cache 或待 TTL 自然过期；建议顺手在 GSC 为新详情页提交 1 次编入索引请求。

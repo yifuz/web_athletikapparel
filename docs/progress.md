@@ -15,7 +15,7 @@
 ## 接下来的工作
 
 1. **站外权威跟进**：**OS Hub 工厂档案（`CN2021314PF2M92`，原 Claim `#6327`）已于 2026-11-26 经所有者确认认领成功并完成认领后资料编辑保存**；继续等待 Merrow、Woolmark、SourceReady 回邮（11-25 查邮暂未见回复）及 `athletik.com.cn` 旧门牌修复。
-2. **下一高 ROI 资产方向（基于 11-27 全站 190 词摸底）**：P3（`/` + `/sportswear-manufacturer/`）、P1（Sportswear 8 条去绿幕视频）及 **`/underwear-manufacturer/`（US 320/月、$5.10 CPC、KD 0）SEO 元数据升级**已分别于 `11-27`～`11-28` 上线生产并完成重抓；下一步高性价比重点为 `/underwear-manufacturer/` 补充 1–2 款男女功能内衣实拍 Showcase（待所有者找齐确切面料款），`Merino`、`Outdoor`、`Knitted Fabrics` 主词正确保持稳态，`Silk Wear` 放最末。
+2. **下一高 ROI 资产方向（基于 11-27 全站 190 词摸底）**：P3（`/` + `/sportswear-manufacturer/`）、P1（Sportswear 8 条去绿幕视频）、`/underwear-manufacturer/`（US 320/月、$5.10 CPC、KD 0）SEO 元数据升级及**第 9 款男款 Merino Wool Boxer Brief（`HY214044`，生产 ID `125`）Showcase**均已上线生产（Underwear 本页正文/预览卡保持静默至 `12-24` 复盘后）；后续如备齐女式内衣实拍可再补 1 款，`Merino`、`Outdoor`、`Knitted Fabrics` 主词正确保持稳态，`Silk Wear` 放最末。
 3. **近期观察窗口**：`12-01` 7 URL GSC 索引复查已提前于 `11-30` 完成（7/7 PASS）；`11-23` 车间短视频帖 7 日后台数据按需补录或跳过（不作卡点）；`2026-12-10` 起 Services 月度索引复查；**`2026-12-18～24` 完整窗口复盘**（10 篇技术指南 + Sportswear/Underwear 升级 + 49 款面料图满 21～28 天后跑正式 SERP/GSC 复盘）。
 
 ## 2026-12 当月工作流水账（按日追加，严禁抹除，月底归档为 `archive/progress-2026-12.md`）
@@ -28,6 +28,7 @@
 | 2026-11-30 | GEO / 文档治理 | 2026-12 全局参谋窗开局：将 11-28 拍板的“永久停产高成本社媒静态图文包、LinkedIn/IG 仅作极轻量门面”纪律同步写入 `AGENTS.md`、`docs/geo/GEO.md` 与 `docs/progress.md`，仅本地提交（不部署、不推送） | [`AGENTS.md`](../AGENTS.md) · [`GEO.md`](geo/GEO.md) · [`publishing-log.md`](geo/distribution/publishing-log.md) |
 | 2026-11-30 | SEO / 网站部署 | 完成 P3 轻量收尾并部署生产：全站清理剩余 5 处 `Technical Knitwear Tech Pack Guide` 旧锚文本与 4 处 `#merino-fabric-examples` 旧锚点（统一为 `Activewear & Sportswear Tech Pack Guide` 与 `#fabric-library`）；同步为 `/sports-accessories-manufacturer/` 升级 Title（`Custom Sports Accessories Manufacturer China | Athletik`）与 Meta（152 字符，补齐 `neck gaiters, balaclavas, ski masks, beanies, glove liners & arm sleeves, FLATLOCK/Merino, MOQ 500`，不动 URL 与 H1），纳入 `rank-math.php` 共享过滤（`2807d44`）。经本地 `php -l` 与全库检索归零后，SSH 部署 5 个 PHP 文件（私有备份 `C:\Users\Administrator\.ssh\athletik-deploy-backups\2026-11-30-p3-cleanup`，同步生产 ID 25 Rank Math DB 兜底 + `wp cache flush`）；线上 `/sports-accessories-manufacturer/`、`/activewear-compression-manufacturing-guide/`、`/merino-wool-manufacturer/` 与 `/underwear-manufacturer/` 裸 URL 全部 `HTTP 200`（`MISS, MISS`）验收通过；完成批量推送 `origin/main` | `2807d44` · [`seo-tags.md`](../seo-tags.md) · `rank-math.php` · `inc/product-category-data.php` |
 | 2026-12-01 | 网站 / Showcase | LocalWP 新增第 9 款男款 Merino Wool Boxer Brief（`HY214044`，ID `101`）。8 个新媒体通过预检，展厅筛选、搜索、四缩略图、视频及 Contact 预填通过双视口验收。Underwear 品类页保持原样。 | [本地验收简报](site/product-showcase-underwear-2026-12-01.md) |
+| 2026-12-01 | 生产部署 / Showcase | 经所有者批准上线，通过 Flywheel SSH 将第 9 款男款 Merino Wool Boxer Brief（`HY214044`，提交 `c2ed3e4`）部署至生产站（3 PHP + 8 媒体全量 SHA-256 与远端 `php -l` 校验通过，私有备份 `C:\Users\Administrator\.ssh\athletik-deploy-backups\2026-12-01-c2ed3e4-underwear-showcase`；受控建页生成生产 ID `125` 并清缓存/Sitemap）；详情页裸 URL、`?nocache=1` 展厅总页、8/8 媒体（视频 `Range 206`）、`/page-sitemap.xml` 与 `/underwear-manufacturer/` 隔离回归全部通过（`/product-showcase/` 裸 URL 待 Flywheel Flush Cache 或 TTL 过期，本地提交暂未 `git push`） | `c2ed3e4` · [部署简报](site/product-showcase-underwear-2026-12-01.md) |
 
 ## 使用与维护
 
