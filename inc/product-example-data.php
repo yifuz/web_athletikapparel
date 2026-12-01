@@ -117,6 +117,26 @@ function myathletik_product_example_data() {
 		);
 	}
 
+	$boxer_media_base = get_stylesheet_directory_uri() . '/assets/images/product-examples/mens-merino-wool-boxer-brief/';
+	$boxer_images     = array();
+	$boxer_image_data = array(
+		'front'     => array( 'Front view', 'Front view of the matte black boxer brief with an ATHLETIK jacquard waistband', 'View front' ),
+		'side-back' => array( 'Side and back view', 'Angled rear view of the black boxer brief showing the short leg and stitched hem', 'View side and back' ),
+		'back-view' => array( 'Back view', 'Back view of the black boxer brief showing the centre-back seam', 'View back' ),
+	);
+	foreach ( $boxer_image_data as $image_key => $image ) {
+		$boxer_images[ $image_key ] = array(
+			'src'       => $boxer_media_base . $image_key . '-1280.webp',
+			'thumbnail' => $boxer_media_base . $image_key . '-640.webp',
+			'srcset'    => $boxer_media_base . $image_key . '-640.webp 640w, ' . $boxer_media_base . $image_key . '-1280.webp 1280w',
+			'width'     => 1280,
+			'height'    => 720,
+			'caption'   => $image[0],
+			'alt'       => $image[1],
+			'control'   => $image[2],
+		);
+	}
+
 	// Owner-confirmed shared fabric and two supplied clips; Local review draft.
 	$set_media_base = get_stylesheet_directory_uri() . '/assets/images/product-examples/mens-half-zip-tights-set/';
 	$set_images = array();
@@ -241,6 +261,63 @@ function myathletik_product_example_data() {
 	);
 
 	return array(
+		'mens-merino-wool-boxer-brief' => array(
+			'slug'             => 'mens-merino-wool-boxer-brief',
+			'seo_title'        => "Men's Merino Wool Boxer Brief | Athletik Clothing",
+			'meta_description' => "View a men's boxer brief in 180 GSM, 100% Merino wool (HY214044), with sample photos, a product video and OEM development options.",
+			'inquiry_category' => 'Underwear',
+			'social_image'     => $boxer_media_base . 'front-social.jpg',
+			'category_slug'    => 'underwear-manufacturer',
+			'category_label'   => 'underwear',
+			'name'             => 'Merino Wool Boxer Brief',
+			'title'            => "Men's Merino Wool Boxer Brief",
+			'intro'            => "This men's short-leg boxer brief uses matte black 180 GSM Merino wool fabric. The sample has a grey-and-black ATHLETIK jacquard elastic waistband, a contoured no-fly pouch, a centre-back seam and coverstitched leg hems.",
+			'summary'          => 'A matte black, short-leg boxer brief with a grey-and-black jacquard waistband and a contoured no-fly pouch.',
+			'material'         => 'merino',
+			'material_label'   => 'Merino wool',
+			'sample_material'  => 'Merino wool',
+			'composition'      => '100% Merino wool',
+			'gsm'              => '180 GSM',
+			'fabric_ref'       => 'HY214044',
+			'use'              => '',
+			'search'           => 'men mens merino wool boxer brief underwear black jacquard HY214044 180 GSM',
+			'media'            => array(
+				'caption_suffix' => 'Studio sample photo',
+				'images'         => $boxer_images,
+				'video'          => array(
+					'src'    => $boxer_media_base . 'overview-1080.mp4',
+					'poster' => $boxer_images['front']['src'],
+				),
+			),
+			'options'          => array(
+				'intro'        => 'Specify the fit, fabric and construction for your OEM underwear brief.',
+				'groups'       => array(
+					array(
+						'title' => 'Fit and construction',
+						'intro' => 'Define the pattern and seam requirements.',
+						'items' => array(
+							'Fit'          => 'Rise, leg length and grading to your size chart.',
+							'Pouch'        => 'No-fly reference or your pouch specification.',
+							'Seam options' => 'Evaluate FLATLOCK or ACTIVESEAM against the selected fabric and seam placement.',
+						),
+					),
+					array(
+						'title' => 'Fabric and waistband',
+						'intro' => 'Define the body fabric and elastic trim.',
+						'items' => array(
+							'Body fabric' => 'HY214044 reference or your target composition and GSM.',
+							'Waistband'   => 'Jacquard artwork, elastic width and colour to your specification.',
+						),
+					),
+				),
+				'shared_title' => 'Order planning',
+				'shared'       => array(
+					'MOQ'           => 'Standard orders start at 500 pieces per style. Smaller orders can be reviewed against the project brief.',
+					'Custom fabric' => 'Typically assessed at 400–500 pieces per colour per style, with mixed sizes, subject to fabric minimums, consumption and colour breakdown.',
+				),
+				'note'         => 'Confirm final construction and materials on the approved development sample.',
+			),
+		),
 		'ocean-depth' => array(
 			'slug'           => 'ocean-depth-merino-wool-blend-set',
 			'seo_title'      => "Women's Merino Wool-Blend Set | Athletik Clothing",

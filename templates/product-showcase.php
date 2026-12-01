@@ -17,6 +17,7 @@ $products        = myathletik_product_showcase_products();
 $total_products  = count( $products );
 $category_order  = array(
 	'sportswear-manufacturer'       => 'Sportswear',
+	'underwear-manufacturer'       => 'Underwear',
 	'merino-wool-manufacturer'      => 'Merino Wool',
 	'outdoor-clothing-manufacturer' => 'Outdoor Clothing',
 );

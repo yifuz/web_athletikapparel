@@ -45,8 +45,9 @@ $facts   = array_filter( $facts, static function ( $value ) {
 	return '' !== (string) $value;
 } );
 $photo_count  = count( $images );
+$thumb_count  = $photo_count + ( $has_video && ! $multiple_videos ? 1 : 0 );
 $thumbs_class = 'ma-pl-thumbs';
-if ( $multiple_videos || ! $has_video ) {
+if ( $multiple_videos || ! $has_video || 4 === $thumb_count ) {
 	$thumbs_class .= ' ma-pl-thumbs--photos';
 }
 if ( $is_portrait ) {
