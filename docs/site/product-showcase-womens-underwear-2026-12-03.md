@@ -1,19 +1,19 @@
-# HY091451 女款定位印花保暖内衣套装 + Underwear 双卡预览区（LocalWP 待审）
+# HY091451 女款定位印花保暖内衣套装 + Underwear 双卡预览区部署简报
 
-- 日期：2026-12-03。状态：`local-verified / awaiting-owner-approval`（仅本地提交，未 `git push`、未部署生产）。
-- 新增第 10 款 OEM Product Showcase：`/product-showcase/womens-alpine-print-thermal-set/`（LocalWP ID `102`），并在 `/underwear-manufacturer/` 挂载男女双卡预览区（`HY091451` 竖图 + `HY214044` 横图），不改动 `/underwear-manufacturer/` 的 Title、Meta、H1、4 子类与 Seamless 正文（上线时作为 `11-28` 观察窗共同变量披露）。
-- 样品事实：`HY091451`、`86% Polyester / 14% Spandex`、`180 GSM`、`Carbondry (coconut-carbon) / antibacterial finish`（无虚构抑菌率与测试标准号，功能验证按客户指定方法在核准批次确认）；`FLATLOCK`/`ACTIVESEAM` 仅列 OEM 选项；标准 MOQ `500 pieces per style`、定制面料/印花 `400–500 pieces per style per colour`。
+- 日期：2026-12-03。提交：`62b3432` + `10c1bb0`（已部署生产并同步推送 `origin/main`）。
+- 生产详情页：`/product-showcase/womens-alpine-print-thermal-set/`（**生产页面 ID `126`**，`publish`，`2026-12-03 02:00:52 UTC`）；既有 10 页（Hub `105` + 旧 9 款 `106～125`）ID 与发布日期不变，复跑 `setup(true)` 返回 `changed=false`。
+- `/underwear-manufacturer/` 已挂载男女双卡预览区（`HY091451` 竖图 + `HY214044` 横图，`.ma-pl-related-products--mixed` 统一 `4 / 3` 白底图框 + `subgrid` 对齐），未改动该页 Title、Meta、H1、4 子类与 Seamless 正文；作为 `11-28` 元数据观察窗的共同变量予以披露。
+- 样品事实：`HY091451`、`86% Polyester / 14% Spandex`、`180 GSM`、`Carbondry (coconut-carbon) / antibacterial finish`（无虚构抑菌率与测试号）；`FLATLOCK`/`ACTIVESEAM` 仅列 OEM 选项；标准 MOQ `500 pieces per style`、定制面料/印花 `400–500 pieces per style per colour`。
 
-## 代码与媒体清单（待批准后按清单部署）
+## 部署清单与私有备份
 
-- **代码（5 文件）**：`inc/product-example-data.php`、`template-parts/product-category/page.php`、`template-parts/product-showcase/entry.php`、`template-parts/product-showcase/card.php`、`style.css`（含混排双卡 `.ma-pl-related-products--mixed` 统一 `4 / 3` 白底图框与 `subgrid` 行对齐）。
-- **媒体（16 文件共 10,453,714 字节 / 9.97 MB，位于 `uploads/myathletik-theme/assets/images/product-examples/womens-alpine-print-thermal-set/`）**：
-  - 照片 WebP（6）：`front/side/back-view` × `-1200.webp`（800×1200）与 `-533.webp`（533×800）；
-  - 社交 JPG（1）：`front-social.jpg`（1200×630 白底居中 `yuvj420p`）；
-  - 视频及帧图（9）：`overview`、`side-stretch`、`back-view` × `-1080.mp4`（1920×1080 24fps SDR，无音轨 `faststart`）、`-poster.webp`（1280×720）、`-thumb.webp`（640×360）。
+- **私有备份**：`C:\Users\Administrator\.ssh\athletik-deploy-backups\2026-12-03-10c1bb0-womens-underwear-showcase\`（含 5 个原主题文件、`showcase-pages-before/after.json` 与 `manifest.json`）。
+- **代码（5 文件，按 LF 规范字节传输，远端 `php -l` 与 SHA-256 全匹配）**：`style.css`、`template-parts/product-showcase/card.php`、`template-parts/product-showcase/entry.php`、`template-parts/product-category/page.php`、`inc/product-example-data.php`。
+- **媒体（16 文件共 10,453,714 字节 / 9.97 MB，传至生产 `uploads/myathletik-theme/assets/images/product-examples/womens-alpine-print-thermal-set/`，SHA-256 全匹配）**：6 张 2:3 竖图 WebP + `1200×630` 白底 `front-social.jpg` + 3 条 1080p 无音轨 `faststart` MP4（`overview`、`side-stretch`、`back-view`）+ 6 张海报/缩略 WebP。
 
-## LocalWP 验收结果
+## 生产 HTTPS 验收结果（2026-12-03）
 
-- 4 个 PHP `php -l` 全部通过；`myathletik_product_showcase_prepare(true)` 预检 `media_count=171`、`plan_count=11`、零冲突；`setup(true)` 新建 Local ID `102`，复跑 `changed=false`，旧 10 页日期与元数据无变动。
-- Codex 于 1440px / 390px 验收 `.ma-pl-related-products--mixed`：左右两卡图片框高度差 `0px`，分隔线、eyebrow、H3、参数行与详情链接水平对齐、参数到链接间距统一 `24px`、零横向溢出，Sportswear 纯竖图与 Merino/Outdoor 纯横图预览无回归。
-- 主目录实测 `http://myathletik-rebuild-02.local/underwear-manufacturer/`、`/product-showcase/womens-alpine-print-thermal-set/`、`/product-showcase/` 与 `style.css` 均 `HTTP 200` 且新类/规则实时生效。
+- 详情页（ID `126`）、`/underwear-manufacturer/`（`has_mixed=True`、`HY091451 + HY214044`）、`/product-showcase/`（`10 product examples`）裸 URL 与 `?nocache=1` 全部 `HTTP 200`（`MISS, MISS`）；
+- 16/16 媒体 `HTTP 200` 字节/SHA 校验全通过，3/3 MP4 `Range: bytes=0-1023` 返回 `HTTP 206`；
+- `/page-sitemap.xml` 裸 URL 已收录 `womens-alpine-print-thermal-set`；`/sportswear-manufacturer/` 与 `/merino-wool-manufacturer/` 回归正常（`has_mixed=False`）；
+- 建议在 GSC 为新详情页提交 1 次编入索引请求（若 `style.css` 边缘静态层暂缓存旧版可在 Flywheel 后台 Flush Cache）。
