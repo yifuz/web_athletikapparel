@@ -38,6 +38,20 @@ if ( 'home' === $context ) {
 $showcase_url   = myathletik_product_showcase_url();
 $seasonal_url   = $showcase_url ? $showcase_url . '#seasonal-sample-gallery' : '';
 $entry_modifier = 'home' === $context ? ' ma-pl-entry--home' : ' ma-pl-entry--' . sanitize_html_class( $context );
+
+$category_aspects = array();
+foreach ( $category_products as $product ) {
+	$image       = $product['media']['images']['front'];
+	$img_width   = ! empty( $image['width'] ) ? absint( $image['width'] ) : 1280;
+	$img_height  = ! empty( $image['height'] ) ? absint( $image['height'] ) : 720;
+	$is_portrait = 'portrait' === ( $product['media']['aspect'] ?? '' ) || $img_height > $img_width;
+	$category_aspects[ $is_portrait ? 'portrait' : 'landscape' ] = true;
+}
+
+$preview_modifier = 1 === count( $category_products ) ? ' ma-pl-related-products--single' : '';
+if ( isset( $category_aspects['portrait'], $category_aspects['landscape'] ) ) {
+	$preview_modifier = ' ma-pl-related-products--mixed';
+}
 ?>
 <section class="ma-pl ma-pl-section ma-pl-surface ma-pl-entry<?php echo esc_attr( $entry_modifier ); ?>" aria-labelledby="ma-pl-<?php echo esc_attr( $context ); ?>-title">
 	<?php if ( 'home' === $context ) : ?>
@@ -175,7 +189,7 @@ $entry_modifier = 'home' === $context ? ' ma-pl-entry--home' : ' ma-pl-entry--' 
 			<?php if ( count( $category_products ) > 1 ) : ?>
 				<p id="ma-pl-<?php echo esc_attr( $context ); ?>-scroll-help" class="ma-pl-preview-help">Swipe or scroll to view both examples.</p>
 			<?php endif; ?>
-			<div class="ma-pl-related-products<?php echo 1 === count( $category_products ) ? ' ma-pl-related-products--single' : ''; ?>" role="region" aria-labelledby="ma-pl-<?php echo esc_attr( $context ); ?>-title"<?php if ( count( $category_products ) > 1 ) : ?> tabindex="0" aria-describedby="ma-pl-<?php echo esc_attr( $context ); ?>-scroll-help"<?php endif; ?>>
+			<div class="ma-pl-related-products<?php echo esc_attr( $preview_modifier ); ?>" role="region" aria-labelledby="ma-pl-<?php echo esc_attr( $context ); ?>-title"<?php if ( count( $category_products ) > 1 ) : ?> tabindex="0" aria-describedby="ma-pl-<?php echo esc_attr( $context ); ?>-scroll-help"<?php endif; ?>>
 				<?php foreach ( array_keys( $category_products ) as $category_key ) : ?>
 					<?php get_template_part( 'template-parts/product-showcase/card', null, array( 'context' => $context, 'product_key' => $category_key ) ); ?>
 				<?php endforeach; ?>
