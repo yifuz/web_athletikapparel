@@ -11,6 +11,7 @@ $category_contexts = array(
 	'merino'     => array( 'slug' => 'merino-wool-manufacturer', 'heading' => 'Merino wool product examples' ),
 	'outdoor'    => array( 'slug' => 'outdoor-clothing-manufacturer', 'heading' => 'Outdoor clothing product examples' ),
 	'sportswear' => array( 'slug' => 'sportswear-manufacturer', 'heading' => 'Sportswear product examples' ),
+	'underwear'  => array( 'slug' => 'underwear-manufacturer', 'heading' => 'Underwear product examples' ),
 );
 if ( 'home' !== $context && ! isset( $category_contexts[ $context ] ) ) {
 	return;

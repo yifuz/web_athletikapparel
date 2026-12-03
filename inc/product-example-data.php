@@ -220,6 +220,16 @@ function myathletik_product_example_data() {
 		)
 	);
 
+	$alpine_media_base = get_stylesheet_directory_uri() . '/assets/images/product-examples/womens-alpine-print-thermal-set/';
+	$alpine_images     = $build_portrait_images(
+		$alpine_media_base,
+		array(
+			'front'     => array( 'Front view', "Front view of the women's light stone khaki thermal set with an alpine-print raglan top and solid full-length leggings", 'View front' ),
+			'side'      => array( 'Side-front view', 'Side-front view showing the alpine print across the upper arm and body of the thermal top', 'View side' ),
+			'back-view' => array( 'Back view', 'Back view of the light stone khaki thermal set showing the wraparound print and solid leggings', 'View back' ),
+		)
+	);
+
 	$build_landscape_videos = static function ( $base, $items ) {
 		$out = array();
 		foreach ( $items as $key => $label ) {
@@ -259,8 +269,74 @@ function myathletik_product_example_data() {
 			'rear-pocket'  => 'Rear zip pocket detail',
 		)
 	);
+	$alpine_videos = $build_landscape_videos(
+		$alpine_media_base,
+		array(
+			'overview'     => 'Front view & upper-body stretch',
+			'side-stretch' => 'Side view & fit in motion',
+			'back-view'    => 'Full-set back view',
+		)
+	);
 
 	return array(
+		'womens-alpine-print-thermal-set' => array(
+			'slug'             => 'womens-alpine-print-thermal-set',
+			'seo_title'        => "Women's Alpine Print Thermal Set | Athletik Clothing",
+			'meta_description' => "View a women's thermal top and leggings set in 180 GSM polyester/spandex (HY091451), with an alpine placement print and OEM development options.",
+			'inquiry_category' => 'Underwear',
+			'social_image'     => $alpine_media_base . 'front-social.jpg',
+			'category_slug'    => 'underwear-manufacturer',
+			'category_label'   => 'underwear',
+			'name'             => 'Alpine Print Thermal Set',
+			'title'            => "Women's Alpine Print Thermal Set",
+			'intro'            => "This women's two-piece thermal set pairs a light stone khaki raglan crew-neck top with solid full-length leggings in 180 GSM polyester/spandex (HY091451). Burgundy and charcoal ski lifts, snowy peaks and Nordic snowflakes wrap around the chest, waist and upper arms of the long-sleeve top. Both pieces have colour-matched stitching.",
+			'summary'          => 'A light stone khaki thermal set with a wraparound alpine placement print on the raglan top and solid full-length leggings.',
+			'characteristics'  => 'Carbondry (coconut-carbon) / antibacterial finish · Alpine placement print · Colour-matched stitching',
+			'material'         => 'polyester',
+			'material_label'   => 'Polyester / Spandex',
+			'sample_material'  => 'Polyester / Spandex',
+			'composition'      => '86% Polyester / 14% Spandex',
+			'gsm'              => '180 GSM',
+			'fabric_ref'       => 'HY091451',
+			'use'              => 'Thermal underwear and cold-weather layering',
+			'facts_note'       => 'This record documents an actual garment sample for OEM/ODM reference. Verify the finish and antibacterial performance on the approved batch using the test methods specified by the customer.',
+			'search'           => 'women womens alpine print placement thermal underwear base layer raglan top leggings khaki HY091451 180 GSM polyester spandex Carbondry',
+			'media'            => array(
+				'aspect'         => 'portrait',
+				'caption_suffix' => 'Studio sample photo',
+				'images'         => $alpine_images,
+				'video'          => $alpine_videos['overview'],
+				'videos'         => $alpine_videos,
+			),
+			'options'          => array(
+				'intro'        => 'Use the set as a reference when specifying fit, print placement and fabric for an OEM thermal underwear program.',
+				'groups'       => array(
+					array(
+						'title' => 'Thermal top development',
+						'intro' => 'Review the print artwork and garment pattern together.',
+						'items' => array(
+							'Fit'             => 'Crew neck, raglan sleeve and body length to your tech pack.',
+							'Print placement' => 'Review your artwork across the body and sleeves, including alignment at seam joins.',
+						),
+					),
+					array(
+						'title' => 'Leggings development',
+						'intro' => 'Specify the fit and construction for the matching leggings.',
+						'items' => array(
+							'Fit'          => 'Rise, waistband and leg length to your size chart.',
+							'Seam options' => 'Evaluate FLATLOCK or ACTIVESEAM against the selected fabric and seam placement.',
+						),
+					),
+				),
+				'shared_title' => 'Material and order planning',
+				'shared'       => array(
+					'Fabric reference'      => 'HY091451 or your target composition, weight and finish.',
+					'MOQ'                   => 'Standard orders start at 500 pieces per style.',
+					'Custom fabric or print' => 'Typically assessed at 400–500 pieces per style per colour, with mixed sizes, subject to fabric minimums, consumption and colour allocation.',
+				),
+				'note'         => 'Confirm fit, print placement and seam construction on the approved development sample.',
+			),
+		),
 		'mens-merino-wool-boxer-brief' => array(
 			'slug'             => 'mens-merino-wool-boxer-brief',
 			'seo_title'        => "Men's Merino Wool Boxer Brief | Athletik Clothing",
