@@ -15,7 +15,13 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return array
  */
 function myathletik_technical_guides_hub_data() {
-	return array(
+	static $hub = null;
+
+	if ( null !== $hub ) {
+		return $hub;
+	}
+
+	$hub = array(
 		'title'            => __( 'Technical Knitwear Guides', 'myathletik-child' ),
 		'seo_title'        => __( 'Technical Knitwear Guides for Buyers | Athletik Clothing', 'myathletik-child' ),
 		'meta_description' => __( 'Practical technical guides for cut-and-sew performance knitwear buyers, covering seam construction, tech packs, testing and OEM evaluation.', 'myathletik-child' ),
@@ -45,6 +51,8 @@ function myathletik_technical_guides_hub_data() {
 			),
 		),
 	);
+
+	return $hub;
 }
 
 /**
@@ -57,7 +65,13 @@ function myathletik_technical_guides_hub_data() {
  * @return array
  */
 function myathletik_technical_article_data() {
-	return array(
+	static $articles = null;
+
+	if ( null !== $articles ) {
+		return $articles;
+	}
+
+	$articles = array(
 		'flatlock-vs-overlock-technical-knitwear' => array(
 			'status'           => 'publish',
 			'category'         => 'seam-construction',
@@ -934,6 +948,8 @@ function myathletik_technical_article_data() {
 			),
 		),
 	);
+
+	return $articles;
 }
 
 /**

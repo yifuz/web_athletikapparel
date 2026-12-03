@@ -10,6 +10,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Existing photographed references are not overwritten by conflicting workbook records.
  */
 function myathletik_fabric_library_data() {
+	static $fabrics = null;
+
+	if ( null !== $fabrics ) {
+		return $fabrics;
+	}
+
 	$rows_2025 = array(
 		array( 'HY254931', 240, array( 'Composition' => '65% Polyester / 25% Merino wool / 10% Nylon' ), 'womens-wool-jacquard-set' ),
 		array( 'HY234257', 160, array( 'Composition' => '75% Polyester / 25% Merino wool' ) ),

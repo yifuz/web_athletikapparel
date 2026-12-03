@@ -743,7 +743,6 @@ function myathletik_ensure_primary_menu() {
 	$locations['primary'] = $menu_id;
 	set_theme_mod( 'nav_menu_locations', $locations );
 }
-add_action( 'init', 'myathletik_ensure_primary_menu', 20 );
 
 /**
  * Normalize an internal menu URL for scheme-independent path comparison.
@@ -917,7 +916,6 @@ function myathletik_ensure_technical_guides_menu_item() {
 		)
 	);
 }
-add_action( 'init', 'myathletik_ensure_technical_guides_menu_item', 21 );
 
 /**
  * Force-correct the "Products" nav menu item URL.
@@ -973,11 +971,8 @@ function myathletik_fix_products_menu_url() {
 		}
 	}
 
-	if ( $changed ) {
-		set_transient( 'myathletik_products_menu_fixed', 1, DAY_IN_SECONDS );
-	}
+	set_transient( 'myathletik_products_menu_fixed', 1, DAY_IN_SECONDS );
 }
-add_action( 'init', 'myathletik_fix_products_menu_url', 30 );
 
 /**
  * Prevent the homepage Products anchor from duplicating the Home active state.
@@ -1050,7 +1045,6 @@ function myathletik_ensure_product_category_pages() {
 		);
 	}
 }
-add_action( 'init', 'myathletik_ensure_product_category_pages', 30 );
 
 /**
  * Seed the Contact page used by page-contact.php.
@@ -1070,7 +1064,6 @@ function myathletik_ensure_contact_page() {
 		)
 	);
 }
-add_action( 'init', 'myathletik_ensure_contact_page', 35 );
 
 /**
  * Seed the Services page used by page-services.php.
@@ -1090,7 +1083,6 @@ function myathletik_ensure_services_page() {
 		)
 	);
 }
-add_action( 'init', 'myathletik_ensure_services_page', 36 );
 
 /**
  * Seed the About page used by page-about-us.php.
@@ -1110,7 +1102,6 @@ function myathletik_ensure_about_page() {
 		)
 	);
 }
-add_action( 'init', 'myathletik_ensure_about_page', 37 );
 
 /**
  * Seed the Sustainability page used by page-sustainability.php.
@@ -1130,7 +1121,6 @@ function myathletik_ensure_sustainability_page() {
 		)
 	);
 }
-add_action( 'init', 'myathletik_ensure_sustainability_page', 38 );
 
 /**
  * Seed every owner-approved, code-rendered technical article page.
@@ -1162,7 +1152,6 @@ function myathletik_ensure_technical_article_pages() {
 		update_post_meta( $page_id, 'rank_math_description', $article['meta_description'] );
 	}
 }
-add_action( 'init', 'myathletik_ensure_technical_article_pages', 39 );
 
 /**
  * Seed the code-rendered Technical Guides content centre.
@@ -1193,7 +1182,71 @@ function myathletik_ensure_technical_guides_page() {
 	update_post_meta( $page_id, 'rank_math_title', $hub['seo_title'] );
 	update_post_meta( $page_id, 'rank_math_description', $hub['meta_description'] );
 }
-add_action( 'init', 'myathletik_ensure_technical_guides_page', 40 );
+
+/**
+ * Build a lightweight signature for one-time theme seed and menu sync tasks.
+ *
+ * Uses autoloaded options plus source file modification times so normal
+ * requests perform zero database queries, while deployments, domain changes,
+ * or front-page changes automatically trigger a single resync.
+ *
+ * @return string
+ */
+function myathletik_seed_sync_signature() {
+	$theme_dir = get_stylesheet_directory();
+	$files     = array(
+		$theme_dir . '/functions.php',
+		$theme_dir . '/inc/product-category-data.php',
+		$theme_dir . '/inc/technical-article-data.php',
+	);
+	$mtimes    = array();
+
+	foreach ( $files as $file ) {
+		$mtimes[] = file_exists( $file ) ? (string) filemtime( $file ) : '0';
+	}
+
+	return implode(
+		'|',
+		array(
+			'v1',
+			(string) get_option( 'home', '' ),
+			(string) get_option( 'page_on_front', '0' ),
+			implode( ':', $mtimes ),
+		)
+	);
+}
+
+/**
+ * Run idempotent page, menu, and SEO-title seed checks only when the theme
+ * sync signature changes.
+ */
+function myathletik_run_seed_sync() {
+	$signature = myathletik_seed_sync_signature();
+
+	if ( get_option( '_myathletik_seed_sync_signature' ) === $signature ) {
+		return;
+	}
+
+	if ( wp_installing() || wp_doing_ajax() || wp_doing_cron() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		return;
+	}
+
+	myathletik_ensure_primary_menu();
+	myathletik_ensure_technical_guides_menu_item();
+	delete_transient( 'myathletik_products_menu_fixed' );
+	myathletik_fix_products_menu_url();
+	myathletik_ensure_product_category_pages();
+	myathletik_sync_home_rank_math_title();
+	myathletik_ensure_contact_page();
+	myathletik_ensure_services_page();
+	myathletik_ensure_about_page();
+	myathletik_ensure_sustainability_page();
+	myathletik_ensure_technical_article_pages();
+	myathletik_ensure_technical_guides_page();
+
+	update_option( '_myathletik_seed_sync_signature', $signature, true );
+}
+add_action( 'init', 'myathletik_run_seed_sync', 20 );
 
 // Note: the /sustainabilty/ -> /sustainability/ 301 redirect that used to live
 // here was removed on 2026-07-21. Decision: no 301 redirects are being done
@@ -1392,7 +1445,6 @@ function myathletik_sync_home_rank_math_title() {
 		update_post_meta( $page_id, 'rank_math_title', $title );
 	}
 }
-add_action( 'init', 'myathletik_sync_home_rank_math_title', 30 );
 
 /**
  * Invalidate the Rank Math Sitemap caches once per managed

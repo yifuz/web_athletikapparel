@@ -19,6 +19,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return array<string,array> Product records keyed by their stable internal identifier.
  */
 function myathletik_product_example_data() {
+	static $examples = null;
+
+	if ( null !== $examples ) {
+		return $examples;
+	}
+
 	$media_base = get_stylesheet_directory_uri() . '/assets/images/product-examples/ocean-depth/';
 	$images     = array();
 	$image_data = array(
@@ -278,7 +284,7 @@ function myathletik_product_example_data() {
 		)
 	);
 
-	return array(
+	$examples = array(
 		'womens-alpine-print-thermal-set' => array(
 			'slug'             => 'womens-alpine-print-thermal-set',
 			'seo_title'        => "Women's Alpine Print Thermal Set | Athletik Clothing",
@@ -902,15 +908,25 @@ function myathletik_product_example_data() {
 			),
 		),
 	);
+
+	return $examples;
 }
 
 /** Shared library metadata; individual examples retain their own search intent. */
 function myathletik_product_showcase_data() {
-	return array(
+	static $data = null;
+
+	if ( null !== $data ) {
+		return $data;
+	}
+
+	$data = array(
 		'slug' => 'product-showcase',
 		'title' => 'Product Showcase',
 		'seo_title' => 'OEM Apparel Product Showcase | Athletik Clothing',
 		'meta_description' => 'Explore real apparel examples from Athletik Clothing, with product photos, videos, fabric specifications and development options for OEM programs.',
 		'social_image' => get_stylesheet_directory_uri() . '/assets/images/product-examples/ocean-depth/front-social.jpg',
 	);
+
+	return $data;
 }

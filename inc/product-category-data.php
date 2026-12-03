@@ -111,7 +111,13 @@ function myathletik_aux_image( $filename ) {
  * @return array
  */
 function myathletik_product_category_data() {
-	return array(
+	static $data = null;
+
+	if ( null !== $data ) {
+		return $data;
+	}
+
+	$data = array(
 		'sportswear-manufacturer' => array(
 			'title'            => __( 'Sportswear', 'myathletik-child' ),
 			'seo_title'        => __( 'Sportswear & Activewear Manufacturer China | Athletik', 'myathletik-child' ),
@@ -1690,6 +1696,8 @@ function myathletik_product_category_data() {
 			),
 		),
 	);
+
+	return $data;
 }
 
 /**

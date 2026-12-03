@@ -22,6 +22,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return array<string,array>
  */
 function myathletik_product_seasonal_gallery_data() {
+	static $items = null;
+
+	if ( null !== $items ) {
+		return $items;
+	}
+
 	$theme_base = get_stylesheet_directory_uri() . '/assets/images/product-seasonal/';
 
 	$build_images = static function ( $slug, $views ) use ( $theme_base ) {
@@ -41,7 +47,7 @@ function myathletik_product_seasonal_gallery_data() {
 		return $out;
 	};
 
-	return array(
+	$items = array(
 		'womens-floral-print-active-set'      => array(
 			'id'               => 'womens-floral-print-active-set',
 			'title'            => "Women's floral-print mock-neck top & leggings set",
@@ -179,6 +185,8 @@ function myathletik_product_seasonal_gallery_data() {
 			),
 		),
 	);
+
+	return $items;
 }
 
 /**
