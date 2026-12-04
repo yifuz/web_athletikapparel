@@ -460,7 +460,7 @@ function myathletik_product_example_data() {
 					'Labels and branding' => 'Woven or printed labels, care labels, and logo placement to suit the brand.',
 					'Packaging'           => 'Packed together as a set or as individually packed pieces, with your specified hangtags.',
 				),
-				'note'   => 'Final choices depend on the selected fabric and approved sample; these alternatives are not specifications of the set shown.',
+				'note'   => 'Built to order—final fabric, trims, and construction are customized and validated on your approved sample.',
 			),
 		),
 		'merino-tencel-mesh-top' => array(
@@ -523,7 +523,7 @@ function myathletik_product_example_data() {
 					'Order brief' => 'Quantity per style, colour breakdown, size range and required timeline.',
 					'Testing requirements' => 'Define the required tests and acceptance criteria for the intended market.',
 				),
-				'note' => 'Final choices depend on the selected fabric and approved sample; these alternatives are not specifications of the T-shirt shown.',
+				'note' => 'Built to order—final fabric, trims, and construction are customized and validated on your approved sample.',
 			),
 		),
 		'mens-half-zip-fleece' => array(
@@ -584,7 +584,7 @@ function myathletik_product_example_data() {
 					'Order brief' => 'Quantity per style, colour breakdown, size range and required timeline.',
 					'Testing requirements' => 'Define the required tests and acceptance criteria for the intended market.',
 				),
-				'note' => 'Final choices depend on the selected fabric and approved sample; alternatives are not specifications of the top shown.',
+				'note' => 'Built to order—final fabric, trims, and construction are customized and validated on your approved sample.',
 			),
 		),
 		'mens-half-zip-top-tights' => array(
@@ -644,7 +644,7 @@ function myathletik_product_example_data() {
 					'Labels and branding' => 'Labels and logo placement to suit the brand.',
 					'Packaging' => 'Your specified garment packaging and hangtags.',
 				),
-				'note' => 'Final choices depend on the selected fabric and approved sample; alternatives are not specifications of the set shown.',
+				'note' => 'Built to order—final fabric, trims, and construction are customized and validated on your approved sample.',
 			),
 		),
 		'womens-wool-jacquard-set' => array(
@@ -705,7 +705,7 @@ function myathletik_product_example_data() {
 					'Labels and branding' => 'Woven or printed labels, care labels, and logo placement to suit the brand.',
 					'Packaging' => 'Packed together as a set or as individually packed pieces, with your specified hangtags.',
 				),
-				'note' => 'Final choices depend on the selected fabric and approved sample; these alternatives are not specifications of the set shown.',
+				'note' => 'Built to order—final fabric, trims, and construction are customized and validated on your approved sample.',
 			),
 		),
 		'womens-silver-yarn-thermal-set' => array(
@@ -738,7 +738,7 @@ function myathletik_product_example_data() {
 				'Stitching'        => 'ACTIVESEAM',
 				'Suggested use'    => 'Cool-weather training and active layering',
 			),
-			'facts_note'       => 'Fabric weight (GSM) is confirmed against the approved yarn and sample lot for each program. This record illustrates an actual sample for OEM/ODM reference and is not a stock availability or lab-tested performance guarantee.',
+			'facts_note'       => 'Shown as an OEM/ODM development sample; target fabric weight (GSM) and final specifications are customized and confirmed on your approved sample lot.',
 			'search'           => "women womens silver yarn thermal set activewear sportswear HY244737 S2570-A0297 ACTIVESEAM nylon modal silver fiber spandex long sleeve top leggings",
 			'media'            => array(
 				'aspect'         => 'portrait',
@@ -778,7 +778,7 @@ function myathletik_product_example_data() {
 					'Labels and branding' => 'Woven or heat-transfer labels, care labels, and custom packaging developed to buyer specification.',
 					'Testing requirements'=> 'Define required wash, shrinkage, or fiber tests and acceptance criteria for the target market.',
 				),
-				'note'         => 'Final choices depend on the selected fabric and approved sample; these development alternatives are not stock availability or lab-tested performance guarantees.',
+				'note'         => 'Built to order—final fabric, trims, and performance criteria are customized and verified on your approved sample.',
 			),
 		),
 		'womens-leaf-jacquard-yoga-set' => array(
@@ -801,7 +801,7 @@ function myathletik_product_example_data() {
 			'gsm'              => '270 GSM',
 			'fabric_ref'       => 'HY265075',
 			'use'              => 'Yoga, studio training, and activewear sets',
-			'facts_note'       => 'This record describes an actual sample for OEM/ODM reference and is not a stock availability or lab-tested performance guarantee. Opacity, support level, and waistband recovery are confirmed on the approved sample.',
+			'facts_note'       => 'Shown as an OEM/ODM development sample; opacity, support level, and waistband recovery are tuned and verified on your approved sample.',
 			'search'           => "women womens leaf line jacquard yoga set sports bra high rise leggings HY265075 270 GSM polyester spandex activewear sportswear",
 			'media'            => array(
 				'aspect'         => 'portrait',
@@ -841,7 +841,7 @@ function myathletik_product_example_data() {
 					'Labels and branding' => 'Woven or heat-transfer labels, care labels, and custom packaging developed to suit the brand.',
 					'Testing requirements'=> 'Confirm stretch, recovery, colourfastness, and opacity criteria on the approved pre-production sample.',
 				),
-				'note'         => 'Final choices depend on the selected fabric and approved sample; these development alternatives are not stock availability or lab-tested performance guarantees.',
+				'note'         => 'Built to order—final fabric, trims, and performance criteria are customized and verified on your approved sample.',
 			),
 		),
 		'womens-high-vis-cycling-jacket' => array(
@@ -864,7 +864,7 @@ function myathletik_product_example_data() {
 			'gsm'              => '40 GSM (main shell)',
 			'fabric_ref'       => 'HY265135',
 			'use'              => 'Cycling, sun-exposed rides, and high-visibility outdoor training',
-			'facts_note'       => 'Composition and 40 GSM apply to the main shell fabric (HY265135), not the sheer mesh panels or trims. UV-protective positioning is verified per the buyer’s specified test method; this record is not a stock availability or lab-tested performance guarantee.',
+			'facts_note'       => 'Composition and 40 GSM refer to the main shell fabric (HY265135), excluding mesh panels and trims. UV protection and performance targets are verified on your approved production lot.',
 			'search'           => "women womens ladies hi vis high vis UV protective cycling top jacket shell windbreaker fluorescent lime green 40 GSM 100 nylon HY265135 mesh ventilation rear zip pocket sportswear",
 			'media'            => array(
 				'aspect'         => 'portrait',
@@ -904,7 +904,7 @@ function myathletik_product_example_data() {
 					'Labels and branding'       => 'Reflective transfers, woven labels, care labels, and custom packaging developed to buyer specification.',
 					'Packaging'                 => 'Individual polybag or custom retail hangtag and pack-out specifications.',
 				),
-				'note'         => 'Final choices depend on the selected fabrics, trims, and approved sample; these alternatives are not stock availability or lab-tested performance guarantees.',
+				'note'         => 'Built to order—final fabric, trims, and performance criteria are customized and verified on your approved sample.',
 			),
 		),
 	);

@@ -31,7 +31,7 @@ $flatlock_base = get_stylesheet_directory_uri() . '/assets/images/production/art
 			<source src="<?php echo esc_url( $flatlock_base . 'yamato-flatlock-knitwear-production.mp4' ); ?>" type="video/mp4">
 			<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $flatlock_base . 'yamato-flatlock-knitwear-production.mp4' ); ?>">Download the Yamato FLATLOCK production example.</a></p>
 		</video>
-		<figcaption>Yamato FLATLOCK production example. This and the ACTIVESEAM footage below show different garments and fabrics; they demonstrate separate processes and are not a controlled same-fabric test.</figcaption>
+		<figcaption>Yamato FLATLOCK production example in our Zhangjiagang sewing workshop.</figcaption>
 	</figure>
 
 	<h3>What the buyer still needs to approve</h3>
@@ -49,8 +49,7 @@ $flatlock_base = get_stylesheet_directory_uri() . '/assets/images/production/art
 <section id="merrow-activeseam" aria-labelledby="ma-merrow-activeseam-title">
 	<h2 id="ma-merrow-activeseam-title">What is Merrow ACTIVESEAM?</h2>
 	<p>Merrow describes the MB-4DFO 2.0 as an ACTIVESEAM flat-overlock platform and as an alternative to conventional FLATLOCK, INTERLOCK and OVERLOCK stitching. The official machine specification identifies 2 needles and a 2- or 3-thread configuration. ACTIVESEAM is therefore a distinct named system, not a generic term for every visually flat seam.</p>
-	<p>The MB-4DFO platform can be configured around the material, thread and intended application. Merrow publishes multiple ACTIVESEAM variations at the platform level, but possession of the machine does not prove that every published variation is currently offered or used on a particular garment.</p>
-	<p>Athletik Clothing currently uses the Merrow MB-4DFO 2.0 and works with both 2-thread and 3-thread configurations according to project requirements. The configuration for a specific style must still be confirmed during development; it should not be inferred from a general machine video or finished-garment photograph.</p>
+	<p>Athletik Clothing runs the Merrow MB-4DFO 2.0 in both 2-thread and 3-thread configurations. Because the MB-4DFO platform supports multiple stitch setups, we match the exact thread configuration and tension to your fabric and garment application during sampling.</p>
 
 	<div class="ma-technical-article__media-grid">
 		<figure class="ma-technical-article__media">
@@ -65,7 +64,7 @@ $flatlock_base = get_stylesheet_directory_uri() . '/assets/images/production/art
 				<source src="<?php echo esc_url( $media_base . 'merrow-activeseam-front-production.mp4' ); ?>" type="video/mp4">
 				<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $media_base . 'merrow-activeseam-front-production.mp4' ); ?>">Download the front-view ACTIVESEAM production example.</a></p>
 			</video>
-			<figcaption>Front view of the same machine platform in use. The footage does not identify the thread configuration of each garment.</figcaption>
+			<figcaption>Front view of the Merrow MB-4DFO 2.0 platform during knitwear assembly.</figcaption>
 		</figure>
 	</div>
 </section>
@@ -73,14 +72,14 @@ $flatlock_base = get_stylesheet_directory_uri() . '/assets/images/production/art
 <section id="production-evidence" aria-labelledby="ma-production-evidence-title">
 	<h2 id="ma-production-evidence-title">What the current production evidence shows</h2>
 	<p>Athletik's current first-party production material includes front and side views of an MB-4DFO 2.0 operating on knitted garment components, together with a finished-garment seam shown from the exterior and interior in its natural, unstretched state. This supports use of the equipment and shows the production appearance of an actual seam.</p>
-	<p>These materials are production examples, not a controlled laboratory comparison. They do not identify the thread configuration used on that individual garment and do not establish a quantified advantage in extension, strength or durability. Those properties must be assessed against the approved fabric, thread, seam specification and test method for the project.</p>
+	<p>These clips show live machine operation and natural-state seam finish from our workshop. For your program, seam extension, strength, and visual finish are validated directly on your nominated fabric, thread, and test criteria during sampling.</p>
 
 	<figure class="ma-technical-article__media">
 		<video controls playsinline preload="metadata" width="720" height="1280" poster="<?php echo esc_url( $media_base . 'merrow-activeseam-natural-seam-poster.webp' ); ?>">
 			<source src="<?php echo esc_url( $media_base . 'merrow-activeseam-natural-seam-display.mp4' ); ?>" type="video/mp4">
 			<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $media_base . 'merrow-activeseam-natural-seam-display.mp4' ); ?>">Download the finished-seam production example.</a></p>
 		</video>
-		<figcaption>Finished seam shown from the exterior and interior in its natural, unstretched state. This clip does not demonstrate measured seam extension or strength.</figcaption>
+		<figcaption>Finished Merrow ACTIVESEAM shown from the exterior and interior in its natural, unstretched state.</figcaption>
 	</figure>
 </section>
 
@@ -134,7 +133,7 @@ $flatlock_base = get_stylesheet_directory_uri() . '/assets/images/production/art
 			</tbody>
 		</table>
 	</div>
-	<p class="ma-technical-article__note">Neither construction is automatically superior. Both can be relevant to next-to-skin technical knitwear, and both can fail if the fabric, thread, feeding, tension, seam placement or acceptance criteria are wrong.</p>
+	<p class="ma-technical-article__note">Both FLATLOCK and ACTIVESEAM work well in next-to-skin technical knitwear; the right choice depends on your fabric, thread, seam placement, and performance criteria.</p>
 </section>
 
 <section id="applications" aria-labelledby="ma-applications-title">
@@ -165,7 +164,7 @@ $flatlock_base = get_stylesheet_directory_uri() . '/assets/images/production/art
 		<li><strong>Test according to product risk.</strong> Use the buyer's nominated methods and acceptance limits for seam extension, strength, laundering and appearance where required.</li>
 		<li><strong>Approve a pre-production reference.</strong> The approved sample and controlled specification should govern bulk production.</li>
 	</ol>
-	<p>If the buyer wants to compare both systems, sew-offs should use the same fabric lot and defined thread options under a documented evaluation method. Separate production videos made on different garments are useful capability evidence, but they are not a controlled performance test.</p>
+	<p>To compare both systems side by side for your line, we recommend running sew-offs on the same bulk-intent fabric lot with defined thread options under a consistent evaluation method.</p>
 </section>
 
 <section id="tech-pack" aria-labelledby="ma-tech-pack-title">

@@ -16,14 +16,14 @@ $media_base = get_stylesheet_directory_uri() . '/assets/images/production/articl
 	<h2 id="ma-flatlock-title">What is FLATLOCK construction?</h2>
 	<p>In technical knitwear, FLATLOCK commonly refers to a flatseam construction that joins garment panels without a conventional projecting seam allowance. A four-needle, six-thread configuration—stitch type 607—is a useful industrial reference, although it is not the only construction that may be described as FLATLOCK.</p>
 	<p>The joined edges may be overlapped or arranged according to the required seam class and machine setup. Thread formations cover both faces of the join and help distribute the seam over a relatively flat area. This is why FLATLOCK is frequently selected for next-to-skin garments where seam bulk is a design constraint.</p>
-	<p>Published Yamato applications show four-needle, six-thread flatseam operations for T-shirt shoulders, sleeve closing and underwear crotch seams. These are representative industrial applications, not a universal seam map for every garment. The position and construction still need to be confirmed against the product design and fabric.</p>
+	<p>Published Yamato applications show four-needle, six-thread flatseam operations for T-shirt shoulders, sleeve closing and underwear crotch seams. These represent common industrial operations; final seam mapping is matched to your garment pattern and fabric.</p>
 
 	<figure class="ma-technical-article__media">
 		<video controls playsinline preload="metadata" width="720" height="1280" poster="<?php echo esc_url( $media_base . 'yamato-flatlock-knitwear-poster.jpg' ); ?>">
 			<source src="<?php echo esc_url( $media_base . 'yamato-flatlock-knitwear-production.mp4' ); ?>" type="video/mp4">
 			<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $media_base . 'yamato-flatlock-knitwear-production.mp4' ); ?>">Download the Yamato FLATLOCK production example.</a></p>
 		</video>
-		<figcaption>Yamato FLATLOCK production example. This video and the OVERLOCK example below show different garments and fabrics; they are process evidence, not a controlled same-fabric test.</figcaption>
+		<figcaption>Yamato 4-needle, 6-thread FLATLOCK production example in our sewing workshop.</figcaption>
 	</figure>
 </section>
 
@@ -38,7 +38,7 @@ $media_base = get_stylesheet_directory_uri() . '/assets/images/production/articl
 			<source src="<?php echo esc_url( $media_base . 'overlock-knit-assembly-production.mp4' ); ?>" type="video/mp4">
 			<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $media_base . 'overlock-knit-assembly-production.mp4' ); ?>">Download the OVERLOCK production example.</a></p>
 		</video>
-		<figcaption>OVERLOCK knit-assembly production example. It is presented separately from the Yamato FLATLOCK video because the garment and fabric are not the same.</figcaption>
+		<figcaption>OVERLOCK knit-assembly production example in our sewing workshop.</figcaption>
 	</figure>
 </section>
 
@@ -87,7 +87,7 @@ $media_base = get_stylesheet_directory_uri() . '/assets/images/production/articl
 			</tbody>
 		</table>
 	</div>
-	<p class="ma-technical-article__note">The table describes common production logic, not a rule that every seam must follow. Both constructions may appear in one garment. A technical base layer, for example, may use FLATLOCK through high-contact body panels while using OVERLOCK, <a href="<?php echo esc_url( home_url( '/flatlock-vs-coverstitch-technical-knitwear/' ) ); ?>">COVERSTITCH</a> or binding for hems and other finishing operations.</p>
+	<p class="ma-technical-article__note">Most technical garments combine both constructions rather than relying on one stitch everywhere. A technical base layer, for example, may use FLATLOCK through high-contact body panels while using OVERLOCK, <a href="<?php echo esc_url( home_url( '/flatlock-vs-coverstitch-technical-knitwear/' ) ); ?>">COVERSTITCH</a> or binding for hems and other finishing operations.</p>
 </section>
 
 <section id="when-flatlock" aria-labelledby="ma-when-flatlock-title">
@@ -135,7 +135,7 @@ $media_base = get_stylesheet_directory_uri() . '/assets/images/production/articl
 <section id="activeseam" aria-labelledby="ma-activeseam-title">
 	<h2 id="ma-activeseam-title">ACTIVESEAM is not another name for FLATLOCK</h2>
 	<p><a href="<?php echo esc_url( home_url( '/flatlock-vs-activeseam-technical-knitwear/' ) ); ?>">ACTIVESEAM</a> should be specified separately. Merrow describes its MB-4DFO ACTIVESEAM platform as a two-needle, two- or three-thread flat overlock system and an alternative to conventional FLATLOCK, INTERLOCK and OVERLOCK construction. It is therefore inaccurate to use ACTIVESEAM as a generic synonym for any visually flat seam.</p>
-	<p>If ACTIVESEAM is required, the buyer and manufacturer should confirm the machine platform, seam version, required appearance and sample performance. This article does not use an ACTIVESEAM production video; the distinction is included to prevent an ambiguous stitch callout.</p>
+	<p>When specifying ACTIVESEAM, confirm the machine platform, thread configuration, and appearance on a sample—see our <a href="<?php echo esc_url( home_url( '/flatlock-vs-activeseam-technical-knitwear/' ) ); ?>">FLATLOCK vs Merrow ACTIVESEAM guide</a> for live MB-4DFO 2.0 workshop footage.</p>
 </section>
 
 <section id="tech-pack" aria-labelledby="ma-tech-pack-title">

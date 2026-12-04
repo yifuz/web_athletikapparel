@@ -195,11 +195,11 @@ function myathletik_technical_article_data() {
 				),
 				array(
 					'question' => __( 'How many threads does the Merrow MB-4DFO 2.0 use?', 'myathletik-child' ),
-					'answer'   => __( 'Merrow\'s official specification lists 2 needles and a 2- or 3-thread configuration. Athletik uses both thread configurations according to project requirements. The setup for an individual garment should be confirmed during sampling rather than inferred from a general production image.', 'myathletik-child' ),
+					'answer'   => __( 'Merrow\'s official specification lists 2 needles and a 2- or 3-thread configuration. Athletik uses both thread configurations according to project requirements. We match the optimal thread configuration to your fabric and confirm it during sampling.', 'myathletik-child' ),
 				),
 				array(
 					'question' => __( 'Is ACTIVESEAM stronger or more stretchable than FLATLOCK?', 'myathletik-child' ),
-					'answer'   => __( 'The seam name alone does not establish the result on a specific garment. Platform-level performance claims should not be applied automatically to a different fabric, thread or setup. Compare sew-offs using the nominated material and agreed test methods.', 'myathletik-child' ),
+					'answer'   => __( 'Seam strength and extension depend on the combination of fabric, thread, and machine setup rather than the stitch name alone. We compare sew-offs on your nominated fabric against your agreed test criteria.', 'myathletik-child' ),
 				),
 				array(
 					'question' => __( 'Can both systems be used for Merino wool base layers?', 'myathletik-child' ),
@@ -799,7 +799,7 @@ function myathletik_technical_article_data() {
 				),
 				array(
 					'question' => __( 'How are squat-proof opacity and compression levels verified before bulk production?', 'myathletik-child' ),
-					'answer'   => __( 'Athletik does not promise generic fixed opacity or compression ratings across styles. Opacity—including squat-proof targets—alongside 4-way stretch, recovery and buyer-specified graduated compression targets are evaluated on the nominated fabric and approved garment sample against agreed test methods and acceptance criteria before bulk cutting.', 'myathletik-child' ),
+					'answer'   => __( 'Opacity—including squat-proof targets—alongside 4-way stretch, recovery, and buyer-specified graduated compression are engineered and verified on your nominated fabric and pre-production sample against your agreed test methods before bulk cutting.', 'myathletik-child' ),
 				),
 				array(
 					'question' => __( 'Should compression shirts and leggings use FLATLOCK (ISO 607) or Merrow ACTIVESEAM?', 'myathletik-child' ),
@@ -815,7 +815,7 @@ function myathletik_technical_article_data() {
 				),
 				array(
 					'question' => __( 'Does Athletik offer ready-stock private-label activewear, and are first-time samples free?', 'myathletik-child' ),
-					'answer'   => __( 'No. Athletik Clothing is a custom cut-and-sew OEM/ODM manufacturer, not a ready-stock relabeling service; main labels, care labels, hangtags, artwork and packaging are developed for approved custom production programs. First-time inquiries are typically charged a sample fee that includes sample shipping, calculated on actual project costs.', 'myathletik-child' ),
+					'answer'   => __( 'No. Athletik Clothing manufactures custom cut-and-sew OEM/ODM orders built to your specification—main labels, care labels, hangtags, artwork and packaging are developed for your production run. First-time inquiries typically carry a sample fee (including courier shipping) based on project scope.', 'myathletik-child' ),
 				),
 			),
 			'references'       => array(

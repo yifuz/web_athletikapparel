@@ -30,7 +30,7 @@ $video_base    = get_stylesheet_directory_uri() . '/assets/images/production/art
 			<source src="<?php echo esc_url( $flatlock_base . 'yamato-flatlock-knitwear-production.mp4' ); ?>" type="video/mp4">
 			<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $flatlock_base . 'yamato-flatlock-knitwear-production.mp4' ); ?>">Download the Yamato FLATLOCK production example.</a></p>
 		</video>
-		<figcaption>Yamato 4-needle, 6-thread FLATLOCK production example. This footage and the COVERSTITCH video below show different garments and fabrics; they demonstrate separate industrial operations and are not a controlled same-fabric performance test.</figcaption>
+		<figcaption>Yamato 4-needle, 6-thread FLATLOCK production example in our sewing workshop.</figcaption>
 	</figure>
 </section>
 
@@ -49,7 +49,7 @@ $video_base    = get_stylesheet_directory_uri() . '/assets/images/production/art
 			<source src="<?php echo esc_url( $video_base . 'coverstitch-hemming-production-web.mp4' ); ?>" type="video/mp4">
 			<p>Your browser does not support embedded video. <a href="<?php echo esc_url( $video_base . 'coverstitch-hemming-production-web.mp4' ); ?>">Download the JACK COVERSTITCH hemming production example.</a></p>
 		</video>
-		<figcaption>JACK industrial flatbed COVERSTITCH hemming in Athletik production. Shown on a separate garment and knitted fabric from the Yamato FLATLOCK footage above; process demonstration only, not a controlled same-fabric performance comparison.</figcaption>
+		<figcaption>JACK industrial flatbed COVERSTITCH hemming in Athletik production.</figcaption>
 	</figure>
 </section>
 

@@ -133,7 +133,7 @@ function myathletik_product_category_data() {
 			'hero_video_poster'   => 'sportswear/sportswear-mens-olive-training-set-hero-poster.webp',
 			'hero_video_position' => 'center center',
 			'hero_video_variant'  => 'split',
-			'intro'            => __( 'China-based OEM/ODM sportswear and activewear programs for custom leggings, yoga wear, compression shirts, gym and fitness tops, and running or cycling layers. We produce tight, fitted, and compression knit silhouettes for B2B apparel brands, with fabric, fit, seam construction, finish, and testing criteria confirmed through material selection and approved samples.', 'myathletik-child' ),
+			'intro'            => __( 'China-based OEM/ODM sportswear and activewear programs for custom leggings, yoga wear, compression shirts, gym and fitness tops, and running or cycling layers. We produce tight, fitted, and compression knit silhouettes for B2B apparel brands, with integrated fabric development, technical seam construction, functional finishing, and sample validation.', 'myathletik-child' ),
 			'buyer_fit'        => array(
 				'heading' => __( 'Is Athletik a fit for your sportswear program?', 'myathletik-child' ),
 				'summary' => __( 'Athletik is a China-based OEM/ODM manufacturer for cut-and-sew knitted sportswear, with production in Zhangjiagang. Its program is best suited to established and mid-sized activewear brands, wholesalers, and importers working from a tech pack, approved reference sample, or defined product brief. It supports coordinated fabric development, fit, technical seam selection, and testing criteria.', 'myathletik-child' ),
@@ -154,7 +154,7 @@ function myathletik_product_category_data() {
 			),
 			'engagement_models' => array(
 				'heading' => __( 'OEM, ODM, and private-label routes for sportswear programs', 'myathletik-child' ),
-				'intro'   => __( 'Athletik reviews each program against the product information available. Every route is built to an approved specification and confirmed production order; we do not offer ready-stock white-label garments.', 'myathletik-child' ),
+				'intro'   => __( 'Every program is made to order to your approved specification rather than ready-stock white-labeling.', 'myathletik-child' ),
 				'items'   => array(
 					array(
 						'label'       => __( 'OEM', 'myathletik-child' ),
@@ -171,7 +171,7 @@ function myathletik_product_category_data() {
 					array(
 						'label'       => __( 'Private label', 'myathletik-child' ),
 						'title'       => __( 'Brand execution for custom programs', 'myathletik-child' ),
-						'description' => __( 'Main labels, care labels, hangtags, artwork, and custom packaging can be developed for the approved sportswear program. This is not a ready-stock relabeling service.', 'myathletik-child' ),
+						'description' => __( 'Main labels, care labels, hangtags, artwork, and custom packaging can be developed for the approved sportswear program.', 'myathletik-child' ),
 						'icon'        => 'customize',
 					),
 				),
@@ -207,7 +207,7 @@ function myathletik_product_category_data() {
 			'subcategories'    => array(
 				array(
 					'title'       => __( 'Fitness tops, gym wear, and compression shirts', 'myathletik-child' ),
-					'description' => __( 'Close-fit fitness tops, gym wear, and compression shirts developed for range-of-motion requirements. FLATLOCK construction can be specified for a low-profile seam, while fabric stretch/recovery and wash-performance targets should be confirmed against the selected material, buyer test criteria, and approved sample.', 'myathletik-child' ),
+					'description' => __( 'Close-fit fitness tops, gym wear, and compression shirts developed for range-of-motion requirements. FLATLOCK construction can be specified for a low-profile seam, paired with stretch-recovery and wash-durability validation on your selected fabric.', 'myathletik-child' ),
 					'image'       => 'sportswear/IMG_3515_4x3.png',
 					'image_alt'    => __( 'Model wearing a heathered performance training tank with printed leggings', 'myathletik-child' ),
 					'image_width'  => 1448,
@@ -223,7 +223,7 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'title'       => __( 'Custom leggings, shorts, and compression wear', 'myathletik-child' ),
-					'description' => __( 'High-stretch custom leggings, shorts, and compression wear - including graduated compression programs where specified - can be developed with power-band waistbands, 4-way-stretch, and power-stretch knits. Opacity, including squat-proof targets, compression level, moisture management, and waistband recovery should be specified for the selected material and confirmed during sampling and project-specific testing.', 'myathletik-child' ),
+					'description' => __( 'High-stretch custom leggings, shorts, and compression wear - including graduated compression programs where specified - can be developed with power-band waistbands, 4-way-stretch, and power-stretch knits. Opacity, including squat-proof targets, compression level, moisture management, and waistband recovery are engineered around your selected fabric and verified during sampling and testing.', 'myathletik-child' ),
 					'image'       => 'sportswear/1U128568_4x3_background_extended_final_v2.png',
 					'image_alt'    => __( 'Model demonstrating stretch in black high-rise performance leggings', 'myathletik-child' ),
 					'image_width'  => 2732,
@@ -253,7 +253,7 @@ function myathletik_product_category_data() {
 							),
 							array(
 								'label'       => __( 'Sample approval', 'myathletik-child' ),
-								'description' => __( 'Confirm fit in movement, waistband recovery, seam extension, and fabric opacity on the actual sample. Required results follow the agreed test method and acceptance criteria.', 'myathletik-child' ),
+								'description' => __( 'Confirm fit in movement, waistband recovery, seam extension, and fabric opacity on the actual sample, validated against your target test standards.', 'myathletik-child' ),
 							),
 						),
 					),
@@ -272,7 +272,7 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'title'       => __( 'Running and cycling apparel layers', 'myathletik-child' ),
-					'description' => __( 'Running and cycling apparel layers can be developed with lightweight knits, mesh ventilation zones, and project-specific moisture-wicking or quick-dry options. Required performance depends on the selected fabric and finish and should be confirmed against buyer test criteria.', 'myathletik-child' ),
+					'description' => __( 'Running and cycling apparel layers can be developed with lightweight knits, mesh ventilation zones, and project-specific moisture-wicking or quick-dry options tuned and verified on your chosen fabric and finish.', 'myathletik-child' ),
 					'image'       => 'sportswear/IMG_7601_4X3.png',
 					'image_alt'    => __( 'Model wearing a red long-sleeve athletic performance layer', 'myathletik-child' ),
 					'image_width'  => 1448,
@@ -287,7 +287,7 @@ function myathletik_product_category_data() {
 					),
 				),
 			),
-			'construction'     => __( 'Construction options include FLATLOCK and, where specified for the program, ACTIVESEAM, together with power-stretch and 4-way-stretch knit options. Moisture management, quick-dry, UV protection, and antimicrobial performance can be developed through material selection and finishing options. The required result should be confirmed for the actual fabric and garment against the agreed test method and acceptance criteria.', 'myathletik-child' ),
+			'construction'     => __( 'Construction options include FLATLOCK and, where specified for the program, ACTIVESEAM, together with power-stretch and 4-way-stretch knit options. Moisture management, quick-dry, UV protection, and antimicrobial performance can be developed through material selection and finishing options, with target performance verified on your production fabric and pre-production sample.', 'myathletik-child' ),
 			'assurance_kicker'  => __( 'Program execution', 'myathletik-child' ),
 			'assurance_heading' => __( 'Sportswear customization and quality checkpoints', 'myathletik-child' ),
 			'assurance_intro'   => __( 'Fit, construction, material, finish, and inspection criteria should be recorded in the current specification and approved sample so bulk production can be reviewed against the same requirements.', 'myathletik-child' ),
@@ -317,7 +317,7 @@ function myathletik_product_category_data() {
 			),
 			'process_kicker'    => __( 'Four-step workflow', 'myathletik-child' ),
 			'process_heading'   => __( 'From sportswear brief to delivered order', 'myathletik-child' ),
-			'process_intro'     => __( 'Each sportswear program moves through four defined commercial and technical stages. Exact timing, testing scope, approval criteria, and delivery responsibilities are confirmed in the project quotation.', 'myathletik-child' ),
+			'process_intro'     => __( 'Each sportswear program moves through four defined commercial and technical stages, with lead times, testing scope, and delivery terms aligned at quotation.', 'myathletik-child' ),
 			'process_steps'     => array(
 				array(
 					'title'       => __( 'Project Brief & Quotation', 'myathletik-child' ),
@@ -341,7 +341,7 @@ function myathletik_product_category_data() {
 			'buyer_questions' => array(
 				array(
 					'question' => __( 'What is the MOQ for sportswear?', 'myathletik-child' ),
-					'answer'   => sprintf( __( 'The public garment MOQ is %s pieces per style. Material, color and size allocation, sampling, testing, and final production terms are confirmed in the project quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
+					'answer'   => sprintf( __( 'Our standard garment MOQ is %s pieces per style, with custom fabric minimums, color splits, sampling, and production timelines aligned during quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
 				),
 				array(
 					'question' => __( 'What should a buyer define before sportswear sampling?', 'myathletik-child' ),
@@ -349,11 +349,11 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'question' => __( 'How are sportswear performance targets confirmed?', 'myathletik-child' ),
-					'answer'   => __( 'Opacity, compression, moisture management, quick-dry, wash performance, and other targets should be defined for the actual material and garment with an agreed test method and acceptance criteria. The result is then confirmed through approved samples and project-specific testing.', 'myathletik-child' ),
+					'answer'   => __( 'We align target test methods for opacity, compression, moisture management, quick-dry, and wash performance during development, then verify them on your nominated fabric and pre-production sample.', 'myathletik-child' ),
 				),
 				array(
 					'question' => __( 'Can a program combine technical construction and custom panels?', 'myathletik-child' ),
-					'answer'   => __( 'FLATLOCK, ACTIVESEAM, power-band waistbands, mesh ventilation zones, and stretch-knit options can be developed where they suit the design. The final combination is confirmed against the garment location, selected material, tech pack, and approved sample.', 'myathletik-child' ),
+					'answer'   => __( 'FLATLOCK, ACTIVESEAM, power-band waistbands, mesh ventilation zones, and stretch-knit options can be developed where they suit the design. We map each feature to your garment zones and validate the full construction on your development sample.', 'myathletik-child' ),
 				),
 			),
 			'image_note'       => __( '[IMAGE: real sportswear product / production shots]', 'myathletik-child' ),
@@ -420,7 +420,7 @@ function myathletik_product_category_data() {
 			'subcategories'    => array(
 				array(
 					'title'       => __( 'Men\'s boxer briefs, trunks, and briefs', 'myathletik-child' ),
-					'description' => __( 'Men\'s boxer briefs, trunks, and briefs developed around the target fit, pouch shape, waistband, leg opening, and fabric stretch. Seam placement and construction, such as FLATLOCK at selected next-to-skin joins, are confirmed against the buyer\'s tech pack and approved sample.', 'myathletik-child' ),
+					'description' => __( 'Men\'s boxer briefs, trunks, and briefs developed around the target fit, pouch shape, waistband, leg opening, and fabric stretch. Seam placement and construction, such as FLATLOCK at selected next-to-skin joins, are tailored to your tech pack and validated during sampling.', 'myathletik-child' ),
 					'image'       => 'underwear/boxer-brief-4x3-1600x1200.jpg',
 					'image_alt'    => __( 'Close-up of gray patterned technical boxer briefs with contoured seams', 'myathletik-child' ),
 					'image_width'  => 1600,
@@ -446,7 +446,7 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'title'       => __( '4-way-stretch performance underwear', 'myathletik-child' ),
-					'description' => __( 'Close-fitting underwear for training, running, travel, and other active use. Material development can address stretch and recovery, moisture management, hand feel, and drying requirements; the required performance should be confirmed on the selected fabric and finished garment against the buyer\'s criteria.', 'myathletik-child' ),
+					'description' => __( 'Close-fitting underwear for training, running, travel, and other active use. Material development can address stretch and recovery, moisture management, hand feel, and drying requirements, verified on your selected fabric and finished sample.', 'myathletik-child' ),
 					'image'       => 'underwear/IMG_5675_4x3.jpg',
 					'image_alt'    => __( 'Model wearing a purple long-sleeve performance underwear set', 'myathletik-child' ),
 					'image_width'  => 1600,
@@ -495,7 +495,7 @@ function myathletik_product_category_data() {
 						'description' => __( 'Develop the size range and garment fit against the buyer\'s measurement requirements.', 'myathletik-child' ),
 					),
 				),
-				'note' => __( 'Any required sewn joins, attachment points, and finishing details are confirmed for each style during sampling. Seamless does not mean every finished garment is entirely free of seams.', 'myathletik-child' ),
+				'note' => __( 'As with standard circular seamless knitwear, required finishing joins—such as waistbands, gussets, or closures—are engineered per style during sampling.', 'myathletik-child' ),
 			),
 			'capability_kicker'  => __( 'Development inputs', 'myathletik-child' ),
 			'capability_heading' => __( 'Define fit, fabric, and seam performance before sampling', 'myathletik-child' ),
@@ -530,7 +530,7 @@ function myathletik_product_category_data() {
 			),
 			'process_kicker'    => __( 'Four-step workflow', 'myathletik-child' ),
 			'process_heading'   => __( 'From underwear brief to delivered order', 'myathletik-child' ),
-			'process_intro'     => __( 'Each underwear and base-layer program moves through four defined commercial and technical stages. Exact timing, testing scope, approval criteria, and delivery responsibilities are confirmed in the project quotation.', 'myathletik-child' ),
+			'process_intro'     => __( 'Each underwear and base-layer program moves through four defined commercial and technical stages, with lead times, testing scope, and delivery terms aligned at quotation.', 'myathletik-child' ),
 			'process_steps'     => array(
 				array(
 					'title'       => __( 'Project Brief & Quotation', 'myathletik-child' ),
@@ -554,7 +554,7 @@ function myathletik_product_category_data() {
 			'buyer_questions' => array(
 				array(
 					'question' => __( 'What is the MOQ for performance underwear?', 'myathletik-child' ),
-					'answer'   => sprintf( __( 'The public garment MOQ is %s pieces per style. Material, color, size allocation, sampling, and final production terms are confirmed in the project quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
+					'answer'   => sprintf( __( 'Our standard garment MOQ is %s pieces per style, with custom fabric minimums, color splits, sampling, and production timelines aligned during quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
 				),
 				array(
 					'question' => __( 'What should a buyer provide before sampling?', 'myathletik-child' ),
@@ -652,7 +652,7 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'title'       => __( 'Hiking and trekking knitwear', 'myathletik-child' ),
-					'description' => __( 'Knit hiking tops, layers, jackets, and pants can be developed around the required fit, stretch, pocket layout, reinforcement, and weather-protection details. Abrasion, thermal, moisture-management, and recovery requirements are checked against the agreed test method and acceptance criteria.', 'myathletik-child' ),
+					'description' => __( 'Knit hiking tops, layers, jackets, and pants can be developed around the required fit, stretch, pocket layout, reinforcement, and weather-protection details. Abrasion, thermal, moisture-management, and recovery requirements are verified against your target test standards.', 'myathletik-child' ),
 					'image'       => 'outdoor clothing/1U153835(1)_4X3.JPG',
 					'image_alt'    => __( 'Model wearing a blue hooded hiking mid-layer', 'myathletik-child' ),
 					'image_width'  => 1600,
@@ -677,10 +677,10 @@ function myathletik_product_category_data() {
 					),
 				),
 			),
-			'construction'     => __( 'Send the product type, intended activity and climate, target market, size range, fit, composition, GSM, knit structure, stretch and recovery targets, weather-protection requirements, seam map, trims, artwork, testing criteria, order quantity, and tech pack or reference sample. Buyers can specify single jersey, interlock, rib, fleece, brushed-back or grid structures, together with knit-based lamination or membrane, DWR, and insulation requirements. Construction options include FLATLOCK, ACTIVESEAM, COVERSTITCH, OVERLOCK, seamless, bonded-welded, and taped seams, plus project-specific zippers, thumbholes, pockets, reinforcement, branding, labels, and packaging. Our manufacturing scope is knitted and knit-based outdoor clothing; non-knit fabric constructions are outside this page\'s production scope.', 'myathletik-child' ),
+			'construction'     => __( 'Send the product type, intended activity and climate, target market, size range, fit, composition, GSM, knit structure, stretch and recovery targets, weather-protection requirements, seam map, trims, artwork, testing criteria, order quantity, and tech pack or reference sample. Buyers can specify single jersey, interlock, rib, fleece, brushed-back or grid structures, together with knit-based lamination or membrane, DWR, and insulation requirements. Construction options include FLATLOCK, ACTIVESEAM, COVERSTITCH, OVERLOCK, seamless, bonded-welded, and taped seams, plus project-specific zippers, thumbholes, pockets, reinforcement, branding, labels, and packaging. We specialize in knitted and knit-based outdoor apparel rather than traditional woven outerwear.', 'myathletik-child' ),
 			'process_kicker'    => __( 'Four-step workflow', 'myathletik-child' ),
 			'process_heading'   => __( 'From outdoor product brief to delivered order', 'myathletik-child' ),
-			'process_intro'     => __( 'Each outdoor program moves through defined material, construction, testing, and approval points. Exact timing, test methods, acceptance criteria, commercial terms, and delivery responsibilities are confirmed in the project quotation.', 'myathletik-child' ),
+			'process_intro'     => __( 'Each outdoor program moves through defined material, construction, testing, and approval points, with lead times, test methods, and delivery terms aligned at quotation.', 'myathletik-child' ),
 			'process_steps'     => array(
 				array(
 					'title'       => __( 'Project Brief & Quotation', 'myathletik-child' ),
@@ -740,7 +740,7 @@ function myathletik_product_category_data() {
 			'buyer_questions'             => array(
 				array(
 					'question' => __( 'What is the MOQ for outdoor clothing?', 'myathletik-child' ),
-					'answer'   => sprintf( __( 'The public garment MOQ is %s pieces per style. Material, color, size allocation, sampling, testing, and final production terms are confirmed in the project quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
+					'answer'   => sprintf( __( 'Our standard garment MOQ is %s pieces per style, with custom fabric minimums, color splits, sampling, and production timelines aligned during quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
 				),
 				array(
 					'question' => __( 'What should a buyer provide before outdoor sampling?', 'myathletik-child' ),
@@ -748,7 +748,7 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'question' => __( 'Can Athletik produce outdoor jackets, hiking pants, and waterproof styles?', 'myathletik-child' ),
-					'answer'   => __( 'Yes, when the program uses knitted or knit-based fabric construction. Jackets, hiking pants, laminated or membrane-based layers, DWR requirements, and taped-seam options are developed against the buyer\'s specification. Non-knit fabric constructions are outside this page\'s production scope.', 'myathletik-child' ),
+					'answer'   => __( 'Yes, when the program uses knitted or knit-based fabric construction. Jackets, hiking pants, laminated or membrane-based layers, DWR requirements, and taped-seam options are developed against the buyer\'s specification. We focus on knitted and knit-based outdoor apparel rather than traditional woven outerwear.', 'myathletik-child' ),
 				),
 				array(
 					'question' => __( 'How are outdoor performance requirements verified?', 'myathletik-child' ),
@@ -807,7 +807,7 @@ function myathletik_product_category_data() {
 			'buying_paths_kicker'  => __( 'Procurement entry points', 'myathletik-child' ),
 			'buying_paths_heading' => __( 'Merino wool programs for specific layering needs', 'myathletik-child' ),
 			'buying_paths_intro'   => __( 'Start the quotation with the product role and intended climate, then define the composition, micron, GSM, knit structure, fit, construction, and testing requirements for the program.', 'myathletik-child' ),
-			'buying_paths_note'    => __( 'The GSM ranges shown are common briefing starting points, not fixed production limits. Final material and garment specifications are confirmed against the buyer\'s requirements and approved sample.', 'myathletik-child' ),
+			'buying_paths_note'    => __( 'These GSM ranges are practical starting points; we tailor final yarn micron, fabric weight, and knit construction to your program brief.', 'myathletik-child' ),
 			'buying_paths_guide'   => 'merino-wool-base-layer-gsm-guide',
 			'buying_paths'         => array(
 				array(
@@ -1048,7 +1048,7 @@ function myathletik_product_category_data() {
 			),
 			'process_kicker'    => __( 'Four-step workflow', 'myathletik-child' ),
 			'process_heading'   => __( 'From Merino wool brief to delivered order', 'myathletik-child' ),
-			'process_intro'     => __( 'Each program moves through defined review and approval points. Exact timing, testing scope, commercial terms, and delivery responsibilities are confirmed in the project quotation.', 'myathletik-child' ),
+			'process_intro'     => __( 'Each program moves through defined review and approval points, with lead times, testing scope, and delivery terms aligned at quotation.', 'myathletik-child' ),
 			'process_steps'     => array(
 				array(
 					'title'       => __( 'Project Brief & Quotation', 'myathletik-child' ),
@@ -1099,7 +1099,7 @@ function myathletik_product_category_data() {
 			'buyer_questions' => array(
 				array(
 					'question' => __( 'Can Athletik manufacture Merino wool base layers with industrial FLATLOCK, and what is the MOQ?', 'myathletik-child' ),
-					'answer'   => sprintf( __( 'Yes. Athletik manufactures Merino wool base-layer tops and bottoms on an OEM/ODM basis and operates more than 30 Yamato FLATLOCK machines for four-needle, six-thread stitch type 607 construction. FLATLOCK is assigned by seam location, fabric, stretch requirements, and the approved sample rather than applied automatically to every seam. The public garment MOQ is %s pieces per style; material, color, size allocation, sampling, testing, and final production terms are confirmed in the project quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
+					'answer'   => sprintf( __( 'Yes. Athletik manufactures Merino wool base-layer tops and bottoms on an OEM/ODM basis and operates more than 30 Yamato FLATLOCK machines for four-needle, six-thread stitch type 607 construction. FLATLOCK is assigned by seam location, fabric, stretch requirements, and the approved sample rather than applied automatically to every seam. Our standard garment MOQ is %s pieces per style, with custom fabric minimums, color splits, sampling, and production timelines aligned during quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
 				),
 				array(
 					'question' => __( 'What should a buyer provide before Merino sampling?', 'myathletik-child' ),
@@ -1188,7 +1188,7 @@ function myathletik_product_category_data() {
 				),
 				array(
 					'title'       => __( 'Silk T-shirts and lightweight apparel', 'myathletik-child' ),
-					'description' => __( 'T-shirts, camisoles, tops, and lightweight apparel developed around the buyer\'s target hand feel, drape, opacity, fit, color, and end use. Material and garment approval criteria are set for the selected silk construction rather than assumed across every program.', 'myathletik-child' ),
+					'description' => __( 'T-shirts, camisoles, tops, and lightweight apparel developed around the buyer\'s target hand feel, drape, opacity, fit, color, and end use. Material weight, finish, and fit standards are tailored to each silk construction during sampling.', 'myathletik-child' ),
 					'image'       => 'silkwear/IMG_5393.jpg',
 					'image_alt'    => __( 'Close-up of a lightweight black silk knit top neckline', 'myathletik-child' ),
 					'image_width'  => 1920,
@@ -1247,7 +1247,7 @@ function myathletik_product_category_data() {
 			'buyer_questions' => array(
 				array(
 					'question' => __( 'What is the MOQ for silk apparel?', 'myathletik-child' ),
-					'answer'   => sprintf( __( 'The public garment MOQ is %s pieces per style. Material, color, size allocation, sampling, testing, and final production terms are confirmed in the project quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
+					'answer'   => sprintf( __( 'Our standard garment MOQ is %s pieces per style, with custom fabric minimums, color splits, sampling, and production timelines aligned during quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
 				),
 				array(
 					'question' => __( 'What should a buyer provide before silk sampling?', 'myathletik-child' ),
@@ -1264,7 +1264,7 @@ function myathletik_product_category_data() {
 			),
 			'process_kicker'    => __( 'Four-step workflow', 'myathletik-child' ),
 			'process_heading'   => __( 'From silk apparel brief to delivered order', 'myathletik-child' ),
-			'process_intro'     => __( 'Each program moves through defined review and approval points. Exact timing, testing scope, commercial terms, and delivery responsibilities are confirmed in the project quotation.', 'myathletik-child' ),
+			'process_intro'     => __( 'Each program moves through defined review and approval points, with lead times, testing scope, and delivery terms aligned at quotation.', 'myathletik-child' ),
 			'process_steps'     => array(
 				array(
 					'title'       => __( 'Project Brief & Quotation', 'myathletik-child' ),
@@ -1458,7 +1458,7 @@ function myathletik_product_category_data() {
 						'development' => __( 'Reference swatch or artwork, pattern scale, yarn colors, GSM, and fabric-back appearance.', 'myathletik-child' ),
 					),
 				),
-				'note' => __( 'These are development directions, not fixed specifications. Final composition, GSM, width, finish, and test criteria are agreed for each fabric program.', 'myathletik-child' ),
+				'note' => __( 'We customize fiber blends, GSM, usable width, finishing, and test targets around each program brief.', 'myathletik-child' ),
 			),
 			'capability_kicker' => __( 'Development & quotation', 'myathletik-child' ),
 			'capability_heading' => __( 'Develop functional knits against an approved specification', 'myathletik-child' ),
@@ -1640,7 +1640,7 @@ function myathletik_product_category_data() {
 			'buyer_questions' => array(
 				array(
 					'question' => __( 'What is the MOQ for technical sports accessories?', 'myathletik-child' ),
-					'answer'   => sprintf( __( 'The public garment MOQ is %s pieces per style. Material, color, size allocation, sampling, testing, and final production terms are confirmed in the project quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
+					'answer'   => sprintf( __( 'Our standard garment MOQ is %s pieces per style, with custom fabric minimums, color splits, sampling, and production timelines aligned during quotation.', 'myathletik-child' ), number_format_i18n( myathletik_public_moq_pieces() ) ),
 				),
 				array(
 					'question' => __( 'What should a buyer provide before accessory sampling?', 'myathletik-child' ),
@@ -1657,7 +1657,7 @@ function myathletik_product_category_data() {
 			),
 			'process_kicker'    => __( 'Four-step workflow', 'myathletik-child' ),
 			'process_heading'   => __( 'From sports accessory brief to delivered order', 'myathletik-child' ),
-			'process_intro'     => __( 'Each program moves through defined review and approval points. Exact timing, testing scope, commercial terms, and delivery responsibilities are confirmed in the project quotation.', 'myathletik-child' ),
+			'process_intro'     => __( 'Each program moves through defined review and approval points, with lead times, testing scope, and delivery terms aligned at quotation.', 'myathletik-child' ),
 			'process_steps'     => array(
 				array(
 					'title'       => __( 'Project Brief & Quotation', 'myathletik-child' ),
