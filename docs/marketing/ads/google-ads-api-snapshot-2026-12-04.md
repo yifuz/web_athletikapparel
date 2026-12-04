@@ -52,3 +52,12 @@
   - 否定词候选：`soccer jersey supplier`（近期 4 点击 / CNY 39.16）、`wholesale tracksuits` / `wholesale workout clothes`（两期 5+ 点击 / CNY 54.69+）、`goalkeeper glove manufacturers`（CNY 10.66）、`darc sport wholesale`（CNY 11.97）、`us athletic clothing manufacturers`（CNY 9.87，美国本地生产意图）。
 - **品类信号**：`yoga wear manufacturer`（6 展示）+ leggings 相关词（3 展示）近期合计 9 展示 0 点击（泛 Sportswear 广告难承接）；`cut and sew` / `underwear` / `merino` / `knitted fabrics` 因未配置相关投放词而无有效展示。
 - **归因边界**：同期 `11-05～12-02` 官网表单实收 3 笔（`11-06`/`11-20`/`11-25`，后两笔自报 `Google or another search engine`），但 Google Ads 平台 `generate_lead = 0`，缺少 UTM/GCLID 证据前不将邮箱询盘归因给 Google Ads。
+
+## 6. 2026-12-04 批准实施与 API 独立验收（9/9 PASS，Day 0 = `2026-12-04`）
+
+经所有者确认变更单并授权内置浏览器操作，已于 `2026-12-04`（账户时间 `2026-12-04 01:39 America/New_York`）在 `Leads-Search-1` 落地全部 6 项优化，并经 Codex 只读 `google_ads` MCP 独立 API 验收 **9/9 PASS**（未触碰安全/账单页）：
+
+- **预算与出价**：日预算 `CNY 20 → CNY 30.00`（30.4 倍月上限 ≤ CNY 912）；`TARGET_SPEND` → `MANUAL_CPC`（`enhanced_cpc_enabled=false`）；广告组默认最高 CPC `CNY 26.00`（9 词 0 独立覆盖）；`DEVICE / MOBILE` `bid_modifier=0.25`（`-75%`，手机上限 `CNY 6.50`）。
+- **止血与否定词**：`activewear supplier`（PHRASE）已 `PAUSED`（其余 8 词 `ENABLED`）；新增 32 条 Campaign 级词组否定词（不全局否 `wholesale`）。
+- **文案、附加链接与归因**：RSA 与 Campaign Callout 全部 3 处 `MOQ 1,000` 清零并更新为 `MOQ 500 Pcs Per Style`；关闭动态站内链接并移除 3 条指向 `/top-sportswear-manufacturers-china/` 的自动 Sitelink；新增 `Product Showcase`（`/product-showcase/`，`ENABLED / ELIGIBLE`）；Campaign `final_url_suffix` 已设为 `utm_source=google&utm_medium=cpc&utm_campaign=leads_search_1`。
+- **观察节点**：约 **14 天后（`2026-12-18` 起）**只读复查桌面/移动花费占比、平均 CPC、可见搜索词纯度及 `generate_lead` / UTM 进站信号，再决定是否调出价或扩词。
