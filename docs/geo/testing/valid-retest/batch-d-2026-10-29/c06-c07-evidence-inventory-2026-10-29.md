@@ -11,9 +11,9 @@ C06 一次有效回答未实际引用 Tech Pack Guide，官网候选为另一篇
 | 项目 | 可追溯证据 | 当前能支持 | 不能支持或仍需确认 |
 |---|---|---|---|
 | C06 Tech Pack 指南 | [现网指南](https://www.athletikapparel.com/technical-knitwear-tech-pack-guide/)；[正文源码](../../../../../template-parts/technical-article/content-technical-knitwear-tech-pack-guide.php) | 已有文控、图纸、POM、面料、接缝图、测试、批准与交接说明，页面已列技术来源；不是缺少通用清单 | 页面未展示可核验的真实匿名项目 POM/BOM、seam map 或批准记录；不能把说明清单当成实际订单记录 |
-| C07 FLATLOCK 生产视频 | [现网页面](https://www.athletikapparel.com/flatlock-vs-overlock-technical-knitwear/)；[既有素材 brief](../../../content/flatlock-vs-overlock-brief.md) §4；源文件 `D:\B-视频素材\CAPCUT成品\羊毛提花260623.mp4` 本次存在 | 已公开的 Yamato FLATLOCK 生产过程示例；同页注明与 OVERLOCK 视频为不同面料与成衣 | 不能仅凭视频确认具体机型、针距、实测线迹类别或性能；不构成同布对比 |
+| C07 FLATLOCK 生产视频 | [现网页面](https://www.athletikapparel.com/flatlock-vs-overlock-technical-knitwear/)；[既有素材 brief](../../../../archive/geo-content-drafts/flatlock-vs-overlock-brief.md) §4；源文件 `D:\B-视频素材\CAPCUT成品\羊毛提花260623.mp4` 本次存在 | 已公开的 Yamato FLATLOCK 生产过程示例；同页注明与 OVERLOCK 视频为不同面料与成衣 | 不能仅凭视频确认具体机型、针距、实测线迹类别或性能；不构成同布对比 |
 | C07 OVERLOCK 生产视频 | 同一现网页面及素材 brief §4；源文件 `D:\B-视频素材\CAPCUT成品\密拷260718.mp4` 本次存在 | 已公开的 OVERLOCK 针织成衣装配过程示例 | 与 FLATLOCK 片段不是同条件比较；不可推导相对强度、舒适度、速度或成本 |
-| Merrow 设备与成衣自然状态 | [既有证据 brief](../../../content/flatlock-vs-activeseam-evidence-brief.md) §2、§4；uploads `myathletik-theme/assets/images/production/articles/flatlock-vs-activeseam/` 下有 `merrow-activeseam-front-production.mp4`、`merrow-activeseam-side-production.mp4`、`merrow-activeseam-natural-seam-display.mp4` | 既有记录注明所有者确认 MB-4DFO 2.0、人物/车间/成衣已获公开同意；自然状态视频展示该成衣接缝外观面和内侧面 | 型号来自所有者确认，不是画面可读铭牌；不能判定具体线配置，也不是强力、伸长或耐久测试。既有同意不自动等于所有新用途均获批准；跨文章复用先核对用途与保密边界 |
+| Merrow 设备与成衣自然状态 | [既有证据 brief](../../../../archive/geo-content-drafts/flatlock-vs-activeseam-evidence-brief.md) §2、§4；uploads `myathletik-theme/assets/images/production/articles/flatlock-vs-activeseam/` 下有 `merrow-activeseam-front-production.mp4`、`merrow-activeseam-side-production.mp4`、`merrow-activeseam-natural-seam-display.mp4` | 既有记录注明所有者确认 MB-4DFO 2.0、人物/车间/成衣已获公开同意；自然状态视频展示该成衣接缝外观面和内侧面 | 型号来自所有者确认，不是画面可读铭牌；不能判定具体线配置，也不是强力、伸长或耐久测试。既有同意不自动等于所有新用途均获批准；跨文章复用先核对用途与保密边界 |
 | 两个已发布工艺视频的本机网页版本 | uploads `myathletik-theme/assets/images/production/articles/flatlock-vs-overlock/` 下 `yamato-flatlock-knitwear-production.mp4`、`overlock-knit-assembly-production.mp4` 与各自 poster；[C07 正文源码](../../../../../template-parts/technical-article/content-flatlock-vs-overlock-technical-knitwear.php) | 本机文件存在，生产页面已提供对应视频入口和不同面料声明 | 本次未逐帧复审、未重新检测生产视频完整播放；已有公开不推定其他项目材料自动获授权 |
 
 现网 C07 已有比较表、工艺变量、测试条件和接缝规格说明；C06 已有接缝图字段及对应指南链接。不要重复添加笼统定义，也不要把 ACTIVESEAM 接缝自然展示误称 FLATLOCK 或 OVERLOCK 的同条件对比。
@@ -31,7 +31,7 @@ C06 一次有效回答未实际引用 Tech Pack Guide，官网候选为另一篇
 
 ## GEO 处置
 
-1. **现在不修改两篇页面。** 内容和已公开生产片段已覆盖基础问题；缺少新的经核验项目证据，不值得重复堆砌。C07 的 2026-10-23 Merino 上下文内链目前仍处于 `measuring`，记录的 Day 7 为 2026-10-30；[变更卡](../../../../seo/implementation/change-cards/seo-v2-005-flatlock-merino-context-link-2026-10-23.md)不证明 Google 已重新抓取。
+1. **现在不修改两篇页面。** 内容和已公开生产片段已覆盖基础问题；缺少新的经核验项目证据，不值得重复堆砌。C07 的 2026-10-23 Merino 上下文内链目前仍处于 `measuring`，记录的 Day 7 为 2026-10-30；[变更卡](../../../../archive/seo-change-cards-2026/seo-v2-005-flatlock-merino-context-link-2026-10-23.md)不证明 Google 已重新抓取。
 2. **优先寻找 C06 的真实、可授权示例。** 若后续提供材料，先审来源、保密及各字段一致性，再决定是否值得准备页面补充；没有材料就保持 unknown，不制作虚构的“真实案例”。
 3. **C07 保持现有视频边界。** 仅当发现可公开的额外接缝样本或规范记录时再评估增量价值；即使添加，也需后续用冻结问题、同口径独立采样观察，不能保证被选为引用，更不能将变化直接归因。
 

@@ -2,7 +2,7 @@
 
 > 记录性质：本页主体是 2026-09-14 的来源样本与当时建议，不作为当前待办。2026-11-04 仅核对文档差异，恢复已批准的透明供应商比较试验边界；没有重新抓取竞品或重做 AI 测试。后续执行状态以 [GEO 工作台](../GEO.md)和对应实施记录为准。
 >
-> 后续证据：所有者已批准[供应商比较指南](../content/top-sportswear-manufacturers-china-draft.md)，并于 2026-09-16 完成生产验收；[分发日志](../distribution/publishing-log.md)记录 09-22 已收录快照及内部 QA 流量污染。[10-29 Google AI Mode 观察](valid-retest/google-ai-mode-2026-10-29/README.md)分别出现引用文章但未推荐 Athletik（BD-01）、推荐并引用（BD-03），不能把二者合并为独立背书或稳定推荐率。此证据支持保留现有受控试验，不授权批量新增榜单。
+> 后续证据：所有者已批准[供应商比较指南](../../archive/geo-content-drafts/top-sportswear-manufacturers-china-draft.md)，并于 2026-09-16 完成生产验收；[分发日志](../distribution/publishing-log.md)记录 09-22 已收录快照及内部 QA 流量污染。[10-29 Google AI Mode 观察](valid-retest/google-ai-mode-2026-10-29/README.md)分别出现引用文章但未推荐 Athletik（BD-01）、推荐并引用（BD-03），不能把二者合并为独立背书或稳定推荐率。此证据支持保留现有受控试验，不授权批量新增榜单。
 
 ## 1. 审计目的与结论
 

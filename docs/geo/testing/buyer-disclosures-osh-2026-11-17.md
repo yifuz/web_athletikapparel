@@ -6,7 +6,7 @@
 
 [Open Supply Hub 工厂档案](https://opensupplyhub.org/facilities/CN2021314PF2M92)的名称为 `Zhangjiagang Athletik Clothing Co. Ltd`，地址为 `No. 15, Zhongxing Road Yangshe Town Zhangjiagang`，与已确认的中国生产实体名称和 15 号地址匹配；OS ID 为 `CN2021314PF2M92`。档案显示尚未认领，本次没有认领、注册、编辑或提交资料。
 
-隔离无头浏览器从公开界面搜索并打开该档案；使用两家买家各自官网给出的 Open Supply Hub 贡献者筛选入口，分别搜索实体名称，两次返回 HTTP 200、1 个匹配项，均为上述 OS ID。2026-11-02 通过匿名 API 和旧工作簿未取得 New Balance 列名的[历史结论](buyer-disclosures-expansion-2026-11-02.md)属于当时访问范围，本次通过公开界面取得了新结果。
+隔离无头浏览器从公开界面搜索并打开该档案；使用两家买家各自官网给出的 Open Supply Hub 贡献者筛选入口，分别搜索实体名称，两次返回 HTTP 200、1 个匹配项，均为上述 OS ID。2026-11-02 通过匿名 API 和旧工作簿未取得 New Balance 列名的[历史结论](../../archive/geo-testing-2026/buyer-disclosures-expansion-2026-11-02.md)属于当时访问范围，本次通过公开界面取得了新结果。
 
 | 来源 | 本次页面可见的事实 | 表述边界 |
 |---|---|---|

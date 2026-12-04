@@ -4,7 +4,7 @@
 >
 > 数据日期：V1 主要为 2026-08-15 至 2026-08-17；最新 V2 结构词与六品类第二轮研究为 2026-10-27
 
-本目录保留研究链路和原始数据。日常决策先读本页和 [`../v2-backlog.md`](../v2-backlog.md)，只有需要复核来源时再进入明细文件。
+本目录保留现行监测索引与原始数据；2026-08～10 历史研究报告（共 14 份）已于 2026-12-04 归档至 [`../../archive/seo-research-2026/`](../../archive/seo-research-2026/)。日常决策先读本页和 [`../v2-backlog.md`](../v2-backlog.md)，只有需要复核来源时再进入明细文件。
 
 ## 1. 已合并的核心结论
 
@@ -20,23 +20,23 @@
 
 | 目的 | 文件 |
 |---|---|
-| 查看六个商业品类的第二轮 US / GB / CA 需求筛选、分层深度快照、现页覆盖对照与自有站区分（不改页） | [`serp-commercial-round2-us-gb-ca-2026-10-27.md`](serp-commercial-round2-us-gb-ca-2026-10-27.md) |
-| 查看 2026-10-27 结构词 depth 50 扩充与材料组合词三市场结果、4 个不可得单元、当前十倍金额限额 | [`knit-structure-serp-expanded-2026-10-27.md`](knit-structure-serp-expanded-2026-10-27.md) |
-| 查看 2026-10-27 single jersey / interlock / rib / jacquard 四组结构词 US / GB / CA 快照、采购意图与样布准备建议（不改页） | [`knit-structure-serp-us-gb-ca-2026-10-27.md`](knit-structure-serp-us-gb-ca-2026-10-27.md) |
-| 查看 2026-09-01 FLATLOCK Guide US / GB / CA 查询意图观测（后续内容归 GEO） | [`serp-flatlock-guide-us-gb-ca-2026-09-01.md`](serp-flatlock-guide-us-gb-ca-2026-09-01.md) |
-| 查看 2026-08-31 US / GB / CA 产品型商业查询刷新 | [`serp-product-intent-refresh-2026-08-31.md`](serp-product-intent-refresh-2026-08-31.md) |
-| 理解北美与欧洲买家任务和搜索语言 | [`seo-search-language-research-v1.md`](seo-search-language-research-v1.md) |
-| 查看首轮候选词和实时 SERP 风险 | [`keyword-validation-v1.md`](keyword-validation-v1.md) |
-| 查看七国首轮历史量 | [`keyword-planner-country-validation-v1.md`](keyword-planner-country-validation-v1.md) |
-| 查看 28 个代表词的 24 个月英语基线 | [`keyword-planner-english-baseline-v2.md`](keyword-planner-english-baseline-v2.md) |
-| 查看 US / CA / UK SERP 意图样本 | [`serp-intent-validation-us-ca-uk-v1.md`](serp-intent-validation-us-ca-uk-v1.md) |
-| 查看最终词簇与页面所有权 | [`keyword-page-mapping-v1.md`](keyword-page-mapping-v1.md) |
+| 查看六个商业品类的第二轮 US / GB / CA 需求筛选、分层深度快照、现页覆盖对照与自有站区分（不改页） | [`serp-commercial-round2-us-gb-ca-2026-10-27.md`](../../archive/seo-research-2026/serp-commercial-round2-us-gb-ca-2026-10-27.md) |
+| 查看 2026-10-27 结构词 depth 50 扩充与材料组合词三市场结果、4 个不可得单元、当前十倍金额限额 | [`knit-structure-serp-expanded-2026-10-27.md`](../../archive/seo-research-2026/knit-structure-serp-expanded-2026-10-27.md) |
+| 查看 2026-10-27 single jersey / interlock / rib / jacquard 四组结构词 US / GB / CA 快照、采购意图与样布准备建议（不改页） | [`knit-structure-serp-us-gb-ca-2026-10-27.md`](../../archive/seo-research-2026/knit-structure-serp-us-gb-ca-2026-10-27.md) |
+| 查看 2026-09-01 FLATLOCK Guide US / GB / CA 查询意图观测（后续内容归 GEO） | [`serp-flatlock-guide-us-gb-ca-2026-09-01.md`](../../archive/seo-research-2026/serp-flatlock-guide-us-gb-ca-2026-09-01.md) |
+| 查看 2026-08-31 US / GB / CA 产品型商业查询刷新 | [`serp-product-intent-refresh-2026-08-31.md`](../../archive/seo-research-2026/serp-product-intent-refresh-2026-08-31.md) |
+| 理解北美与欧洲买家任务和搜索语言 | [`seo-search-language-research-v1.md`](../../archive/seo-research-2026/seo-search-language-research-v1.md) |
+| 查看首轮候选词和实时 SERP 风险 | [`keyword-validation-v1.md`](../../archive/seo-research-2026/keyword-validation-v1.md) |
+| 查看七国首轮历史量 | [`keyword-planner-country-validation-v1.md`](../../archive/seo-research-2026/keyword-planner-country-validation-v1.md) |
+| 查看 28 个代表词的 24 个月英语基线 | [`keyword-planner-english-baseline-v2.md`](../../archive/seo-research-2026/keyword-planner-english-baseline-v2.md) |
+| 查看 US / CA / UK SERP 意图样本 | [`serp-intent-validation-us-ca-uk-v1.md`](../../archive/seo-research-2026/serp-intent-validation-us-ca-uk-v1.md) |
+| 查看最终词簇与页面所有权 | [`keyword-page-mapping-v1.md`](../../archive/seo-research-2026/keyword-page-mapping-v1.md) |
 
 三轮美国自然变体发现分别保存在：
 
-- [`keyword-discovery-commercial-us-v1.md`](keyword-discovery-commercial-us-v1.md)；
-- [`keyword-discovery-product-material-us-v1.md`](keyword-discovery-product-material-us-v1.md)；
-- [`keyword-discovery-procurement-info-us-v1.md`](keyword-discovery-procurement-info-us-v1.md)。
+- [`keyword-discovery-commercial-us-v1.md`](../../archive/seo-research-2026/keyword-discovery-commercial-us-v1.md)；
+- [`keyword-discovery-product-material-us-v1.md`](../../archive/seo-research-2026/keyword-discovery-product-material-us-v1.md)；
+- [`keyword-discovery-procurement-info-us-v1.md`](../../archive/seo-research-2026/keyword-discovery-procurement-info-us-v1.md)。
 
 ## 3. 原始与归一化数据
 
